@@ -1,0 +1,46 @@
+{
+  "category": "hexcasting:patterns/spells",
+  "condition": {
+    "advancement": "hexcasting:root",
+    "flag": "",
+    "type": "hexcasting:guide_visibility"
+  },
+  "hide_while_locked": false,
+  "icon": {
+    "id": "minecraft:golden_pickaxe"
+  },
+  "id": "hexcasting:patterns/spells/hexical_specialized_breaking",
+  "name": "hexical.page.specialized_breaking.title",
+  "pages": [
+    {
+      "condition": {
+        "advancement": "hexcasting:root",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "hexical:break_fortune",
+      "input": "guide.hexical.patterns.spells.specialized_breaking.0.input",
+      "op_id": "hexical:break_fortune",
+      "output": "",
+      "text": "guide.hexical.patterns.spells.specialized_breaking.0.text",
+      "type": "hexcasting:pattern"
+    },
+    {
+      "condition": {
+        "advancement": "hexcasting:root",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "hexical:break_silk",
+      "input": "guide.hexical.patterns.spells.specialized_breaking.1.input",
+      "op_id": "hexical:break_silk",
+      "output": "",
+      "text": "guide.hexical.patterns.spells.specialized_breaking.1.text",
+      "type": "hexcasting:pattern"
+    }
+  ],
+  "sort_number": 11,
+  "type": "modonomicon:content",
+  "x": 0,
+  "y": 0
+}

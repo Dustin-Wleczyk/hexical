@@ -1,0 +1,53 @@
+{
+  "category": "hexcasting:greatwork",
+  "condition": {
+    "advancement": "hexcasting:enlightenment",
+    "flag": "",
+    "type": "hexcasting:guide_visibility"
+  },
+  "hide_while_locked": false,
+  "icon": {
+    "id": "hexical:pedestal"
+  },
+  "id": "hexcasting:greatwork/hexical_pedestal_circles",
+  "name": "hexical.page.pedestal_circles.title",
+  "pages": [
+    {
+      "condition": {
+        "advancement": "hexcasting:enlightenment",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "page_0",
+      "text": "guide.hexical.greatwork.pedestal_circles.0.text",
+      "title": "",
+      "type": "modonomicon:text"
+    },
+    {
+      "condition": {
+        "advancement": "hexcasting:enlightenment",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "page_1",
+      "text": "guide.hexical.greatwork.pedestal_circles.1.text",
+      "title": "",
+      "type": "modonomicon:text"
+    },
+    {
+      "condition": {
+        "advancement": "hexcasting:enlightenment",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "page_2",
+      "text": "guide.hexical.greatwork.pedestal_circles.2.text",
+      "title": "",
+      "type": "modonomicon:text"
+    }
+  ],
+  "sort_number": 4,
+  "type": "modonomicon:content",
+  "x": 0,
+  "y": 0
+}

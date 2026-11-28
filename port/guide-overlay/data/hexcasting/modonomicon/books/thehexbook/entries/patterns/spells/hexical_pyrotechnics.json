@@ -1,0 +1,88 @@
+{
+  "category": "hexcasting:patterns/spells",
+  "condition": {
+    "advancement": "hexcasting:root",
+    "flag": "",
+    "type": "hexcasting:guide_visibility"
+  },
+  "hide_while_locked": false,
+  "icon": {
+    "id": "minecraft:firework_rocket"
+  },
+  "id": "hexcasting:patterns/spells/hexical_pyrotechnics",
+  "name": "hexical.page.pyrotechnics.title",
+  "pages": [
+    {
+      "condition": {
+        "advancement": "hexcasting:root",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "page_0",
+      "text": "guide.hexical.patterns.spells.pyrotechnics.0.text",
+      "title": "",
+      "type": "modonomicon:text"
+    },
+    {
+      "condition": {
+        "advancement": "hexcasting:root",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "hexical:conjure_firework",
+      "input": "guide.hexical.patterns.spells.pyrotechnics.1.input",
+      "op_id": "hexical:conjure_firework",
+      "output": "",
+      "text": "guide.hexical.patterns.spells.pyrotechnics.1.text",
+      "type": "hexcasting:pattern"
+    },
+    {
+      "condition": {
+        "advancement": "hexcasting:root",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "page_2",
+      "text": "guide.hexical.patterns.spells.pyrotechnics.2.text",
+      "title": "",
+      "type": "modonomicon:text"
+    },
+    {
+      "condition": {
+        "advancement": "hexcasting:root",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "page_3",
+      "text": "guide.hexical.patterns.spells.pyrotechnics.3.text",
+      "title": "",
+      "type": "modonomicon:text"
+    },
+    {
+      "condition": {
+        "advancement": "hexcasting:root",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "page_4",
+      "text": "guide.hexical.patterns.spells.pyrotechnics.4.text",
+      "title": "",
+      "type": "modonomicon:text"
+    },
+    {
+      "condition": {
+        "advancement": "hexcasting:root",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "page_5",
+      "text": "guide.hexical.patterns.spells.pyrotechnics.5.text",
+      "title": "",
+      "type": "modonomicon:text"
+    }
+  ],
+  "sort_number": 30,
+  "type": "modonomicon:content",
+  "x": 0,
+  "y": 0
+}

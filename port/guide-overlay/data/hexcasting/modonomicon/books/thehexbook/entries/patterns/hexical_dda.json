@@ -1,0 +1,66 @@
+{
+  "category": "hexcasting:patterns",
+  "condition": {
+    "advancement": "hexcasting:root",
+    "flag": "",
+    "type": "hexcasting:guide_visibility"
+  },
+  "hide_while_locked": false,
+  "icon": {
+    "id": "minecraft:spectral_arrow"
+  },
+  "id": "hexcasting:patterns/hexical_dda",
+  "name": "hexical.page.dda.title",
+  "pages": [
+    {
+      "condition": {
+        "advancement": "hexcasting:root",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "page_0",
+      "text": "guide.hexical.patterns.dda.0.text",
+      "title": "",
+      "type": "modonomicon:text"
+    },
+    {
+      "condition": {
+        "advancement": "hexcasting:root",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "page_1",
+      "text": "guide.hexical.patterns.dda.1.text",
+      "title": "",
+      "type": "modonomicon:text"
+    },
+    {
+      "condition": {
+        "advancement": "hexcasting:root",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "page_2",
+      "text": "guide.hexical.patterns.dda.2.text",
+      "title": "",
+      "type": "modonomicon:text"
+    },
+    {
+      "condition": {
+        "advancement": "hexcasting:root",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "hexical:dda",
+      "input": "guide.hexical.patterns.dda.3.input",
+      "op_id": "hexical:dda",
+      "output": "guide.hexical.patterns.dda.3.output",
+      "text": "guide.hexical.patterns.dda.3.text",
+      "type": "hexcasting:pattern"
+    }
+  ],
+  "sort_number": 7,
+  "type": "modonomicon:content",
+  "x": 0,
+  "y": 0
+}

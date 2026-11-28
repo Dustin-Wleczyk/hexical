@@ -1,0 +1,72 @@
+{
+  "category": "hexcasting:items",
+  "condition": {
+    "advancement": "hexcasting:root",
+    "flag": "",
+    "type": "hexcasting:guide_visibility"
+  },
+  "hide_while_locked": false,
+  "icon": {
+    "id": "hexical:pedestal"
+  },
+  "id": "hexcasting:items/hexical_pedestals",
+  "name": "hexical.page.pedestal.title",
+  "pages": [
+    {
+      "condition": {
+        "advancement": "hexcasting:root",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "page_0",
+      "text": "guide.hexical.items.pedestals.0.text",
+      "title": "",
+      "type": "modonomicon:text"
+    },
+    {
+      "condition": {
+        "advancement": "hexcasting:root",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "page_1",
+      "recipe_id_1": "hexical:pedestal",
+      "text": "guide.hexical.items.pedestals.1.text",
+      "title1": "",
+      "type": "modonomicon:crafting_recipe"
+    },
+    {
+      "condition": {
+        "advancement": "hexcasting:root",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "page_2",
+      "recipes": [
+        "hexical:carpeted_pedestal/white_carpeted_pedestal",
+        "hexical:carpeted_pedestal/orange_carpeted_pedestal",
+        "hexical:carpeted_pedestal/magenta_carpeted_pedestal",
+        "hexical:carpeted_pedestal/light_blue_carpeted_pedestal",
+        "hexical:carpeted_pedestal/yellow_carpeted_pedestal",
+        "hexical:carpeted_pedestal/lime_carpeted_pedestal",
+        "hexical:carpeted_pedestal/pink_carpeted_pedestal",
+        "hexical:carpeted_pedestal/gray_carpeted_pedestal",
+        "hexical:carpeted_pedestal/light_gray_carpeted_pedestal",
+        "hexical:carpeted_pedestal/cyan_carpeted_pedestal",
+        "hexical:carpeted_pedestal/purple_carpeted_pedestal",
+        "hexical:carpeted_pedestal/blue_carpeted_pedestal",
+        "hexical:carpeted_pedestal/brown_carpeted_pedestal",
+        "hexical:carpeted_pedestal/green_carpeted_pedestal",
+        "hexical:carpeted_pedestal/red_carpeted_pedestal",
+        "hexical:carpeted_pedestal/black_carpeted_pedestal"
+      ],
+      "text": "guide.hexical.items.pedestals.2.text",
+      "title": "guide.hexical.items.pedestals.2.heading",
+      "type": "hexcasting:crafting_multi"
+    }
+  ],
+  "sort_number": 11,
+  "type": "modonomicon:content",
+  "x": 0,
+  "y": 0
+}

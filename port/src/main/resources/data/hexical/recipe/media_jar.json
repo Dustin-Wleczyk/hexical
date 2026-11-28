@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "key": {
+    "P": "hexcasting:edified_pressure_plate",
+    "B": "minecraft:glass_bottle",
+    "G": "minecraft:glass_pane"
+  },
+  "pattern": [
+    " P ",
+    "GBG",
+    " G "
+  ],
+  "result": {
+    "id": "hexical:media_jar"
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "black": "minecraft:black_concrete",
+  "blue": "minecraft:blue_concrete",
+  "brown": "minecraft:brown_concrete",
+  "cyan": "minecraft:cyan_concrete",
+  "gray": "minecraft:gray_concrete",
+  "green": "minecraft:green_concrete",
+  "light_blue": "minecraft:light_blue_concrete",
+  "light_gray": "minecraft:light_gray_concrete",
+  "lime": "minecraft:lime_concrete",
+  "magenta": "minecraft:magenta_concrete",
+  "orange": "minecraft:orange_concrete",
+  "pink": "minecraft:pink_concrete",
+  "purple": "minecraft:purple_concrete",
+  "red": "minecraft:red_concrete",
+  "white": "minecraft:white_concrete",
+  "yellow": "minecraft:yellow_concrete"
+}

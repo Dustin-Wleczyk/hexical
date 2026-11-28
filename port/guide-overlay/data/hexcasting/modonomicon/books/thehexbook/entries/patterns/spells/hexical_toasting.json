@@ -1,0 +1,92 @@
+{
+  "category": "hexcasting:patterns/spells",
+  "condition": {
+    "advancement": "hexcasting:root",
+    "flag": "",
+    "type": "hexcasting:guide_visibility"
+  },
+  "hide_while_locked": false,
+  "icon": {
+    "id": "minecraft:cherry_sign"
+  },
+  "id": "hexcasting:patterns/spells/hexical_toasting",
+  "name": "hexical.page.toasting.title",
+  "pages": [
+    {
+      "condition": {
+        "advancement": "hexcasting:root",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "page_0",
+      "text": "guide.hexical.patterns.spells.toasting.0.text",
+      "title": "",
+      "type": "modonomicon:text"
+    },
+    {
+      "condition": {
+        "advancement": "hexcasting:root",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "page_1",
+      "text": "guide.hexical.patterns.spells.toasting.1.text",
+      "title": "",
+      "type": "modonomicon:text"
+    },
+    {
+      "condition": {
+        "advancement": "hexcasting:root",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "hexical:send_telepathy",
+      "input": "guide.hexical.patterns.spells.toasting.2.input",
+      "op_id": "hexical:send_telepathy",
+      "output": "",
+      "text": "guide.hexical.patterns.spells.toasting.2.text",
+      "type": "hexcasting:pattern"
+    },
+    {
+      "condition": {
+        "advancement": "hexcasting:root",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "hexical:shout_telepathy",
+      "input": "guide.hexical.patterns.spells.toasting.3.input",
+      "op_id": "hexical:shout_telepathy",
+      "output": "",
+      "text": "guide.hexical.patterns.spells.toasting.3.text",
+      "type": "hexcasting:pattern"
+    },
+    {
+      "condition": {
+        "advancement": "hexcasting:root",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "hexical:toast",
+      "input": "guide.hexical.patterns.spells.toasting.4.input",
+      "op_id": "hexical:toast",
+      "output": "",
+      "text": "guide.hexical.patterns.spells.toasting.4.text",
+      "type": "hexcasting:pattern"
+    },
+    {
+      "condition": {
+        "advancement": "hexcasting:root",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "page_5",
+      "text": "guide.hexical.patterns.spells.toasting.5.text",
+      "title": "",
+      "type": "modonomicon:text"
+    }
+  ],
+  "sort_number": 2,
+  "type": "modonomicon:content",
+  "x": 0,
+  "y": 0
+}

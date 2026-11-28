@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "C": "minecraft:magenta_carpet",
+    "P": "hexical:pedestal"
+  },
+  "pattern": [
+    "C",
+    "P"
+  ],
+  "result": {
+    "id": "hexical:magenta_carpeted_pedestal"
+  },
+  "show_notification": true
+}

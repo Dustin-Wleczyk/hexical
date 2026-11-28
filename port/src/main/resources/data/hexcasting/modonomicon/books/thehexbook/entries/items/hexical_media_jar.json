@@ -1,0 +1,143 @@
+{
+  "category": "hexcasting:items",
+  "condition": {
+    "advancement": "hexcasting:root",
+    "flag": "",
+    "type": "hexcasting:guide_visibility"
+  },
+  "hide_while_locked": false,
+  "icon": {
+    "components": {
+      "minecraft:custom_data": {
+        "media": 6400000
+      }
+    },
+    "id": "hexical:media_jar"
+  },
+  "id": "hexcasting:items/hexical_media_jar",
+  "name": "hexical.page.media_jar.title",
+  "pages": [
+    {
+      "condition": {
+        "advancement": "hexcasting:root",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "page_0",
+      "text": "guide.hexical.items.media_jar.0.text",
+      "title": "",
+      "type": "modonomicon:text"
+    },
+    {
+      "condition": {
+        "advancement": "hexcasting:root",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "page_1",
+      "recipe_id_1": "hexical:media_jar",
+      "text": "guide.hexical.items.media_jar.1.text",
+      "title1": "",
+      "type": "modonomicon:crafting_recipe"
+    },
+    {
+      "condition": {
+        "advancement": "hexcasting:root",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "page_2",
+      "text": "guide.hexical.items.media_jar.2.text",
+      "title": "",
+      "type": "modonomicon:text"
+    },
+    {
+      "condition": {
+        "advancement": "hexcasting:root",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "page_3",
+      "recipe": "hexical:transmuting/enchant_apple",
+      "text": "guide.hexical.items.media_jar.3.text",
+      "title": "guide.hexical.items.media_jar.3.title",
+      "type": "hexical:transmuting"
+    },
+    {
+      "condition": {
+        "advancement": "hexcasting:root",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "page_4",
+      "recipe": "hexical:transmuting/cry_obsidian",
+      "text": "guide.hexical.items.media_jar.4.text",
+      "title": "guide.hexical.items.media_jar.4.title",
+      "type": "hexical:transmuting"
+    },
+    {
+      "condition": {
+        "advancement": "hexcasting:root",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "page_5",
+      "recipe": "hexical:transmuting/uncry_obsidian",
+      "text": "guide.hexical.items.media_jar.5.text",
+      "title": "guide.hexical.items.media_jar.5.title",
+      "type": "hexical:transmuting"
+    },
+    {
+      "condition": {
+        "advancement": "hexcasting:root",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "page_6",
+      "recipe": "hexical:transmuting/thoughtknot",
+      "text": "guide.hexical.items.media_jar.6.text",
+      "title": "guide.hexical.items.media_jar.6.title",
+      "type": "hexical:transmuting"
+    },
+    {
+      "condition": {
+        "advancement": "hexcasting:root",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "page_7",
+      "recipe": "hexical:transmuting/unthoughtknot",
+      "text": "guide.hexical.items.media_jar.7.text",
+      "title": "guide.hexical.items.media_jar.7.title",
+      "type": "hexical:transmuting"
+    },
+    {
+      "condition": {
+        "advancement": "hexcasting:root",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "page_8",
+      "recipe": "hexical:transmuting/fossil_fuel",
+      "text": "guide.hexical.items.media_jar.8.text",
+      "title": "guide.hexical.items.media_jar.8.title",
+      "type": "hexical:transmuting"
+    },
+    {
+      "condition": {
+        "advancement": "hexcasting:root",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "page_9",
+      "recipe": "hexical:transmuting/renewable_fuel",
+      "text": "guide.hexical.items.media_jar.9.text",
+      "title": "guide.hexical.items.media_jar.9.title",
+      "type": "hexical:transmuting"
+    }
+  ],
+  "sort_number": 4,
+  "type": "modonomicon:content",
+  "x": 0,
+  "y": 0
+}

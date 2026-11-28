@@ -1,0 +1,44 @@
+{
+  "category": "hexcasting:patterns/spells",
+  "condition": {
+    "advancement": "hexcasting:root",
+    "flag": "",
+    "type": "hexcasting:guide_visibility"
+  },
+  "hide_while_locked": false,
+  "icon": {
+    "id": "minecraft:redstone_torch"
+  },
+  "id": "hexcasting:patterns/spells/hexical_redstone_pin",
+  "name": "hexical.page.redstone_pin.title",
+  "pages": [
+    {
+      "condition": {
+        "advancement": "hexcasting:root",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "hexical:redstone_pin",
+      "input": "guide.hexical.patterns.spells.redstone_pin.0.input",
+      "op_id": "hexical:redstone_pin",
+      "output": "",
+      "text": "guide.hexical.patterns.spells.redstone_pin.0.text",
+      "type": "hexcasting:pattern"
+    },
+    {
+      "condition": {
+        "advancement": "hexcasting:root",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "page_1",
+      "text": "guide.hexical.patterns.spells.redstone_pin.1.text",
+      "title": "",
+      "type": "modonomicon:text"
+    }
+  ],
+  "sort_number": 11,
+  "type": "modonomicon:content",
+  "x": 0,
+  "y": 0
+}

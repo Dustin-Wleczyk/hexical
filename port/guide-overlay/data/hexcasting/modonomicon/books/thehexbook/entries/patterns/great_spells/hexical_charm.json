@@ -1,0 +1,116 @@
+{
+  "category": "hexcasting:patterns/great_spells",
+  "condition": {
+    "advancement": "hexcasting:root",
+    "flag": "",
+    "type": "hexcasting:guide_visibility"
+  },
+  "hide_while_locked": false,
+  "icon": {
+    "id": "minecraft:enchanted_book"
+  },
+  "id": "hexcasting:patterns/great_spells/hexical_charm",
+  "name": "hexcasting.action.hexical:charm",
+  "pages": [
+    {
+      "condition": {
+        "advancement": "hexcasting:root",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "page_0",
+      "text": "guide.hexical.patterns.great_spells.charm.0.text",
+      "title": "",
+      "type": "modonomicon:text"
+    },
+    {
+      "condition": {
+        "advancement": "hexcasting:root",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "page_1",
+      "text": "guide.hexical.patterns.great_spells.charm.1.text",
+      "title": "",
+      "type": "modonomicon:text"
+    },
+    {
+      "condition": {
+        "advancement": "hexcasting:root",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "hexical:charm",
+      "input": "guide.hexical.patterns.great_spells.charm.2.input",
+      "op_id": "hexical:charm",
+      "output": "",
+      "text": "guide.hexical.patterns.great_spells.charm.2.text",
+      "type": "hexcasting:pattern"
+    },
+    {
+      "condition": {
+        "advancement": "hexcasting:root",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "page_3",
+      "text": "guide.hexical.patterns.great_spells.charm.3.text",
+      "title": "",
+      "type": "modonomicon:text"
+    },
+    {
+      "condition": {
+        "advancement": "hexcasting:root",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "hexical:discharm",
+      "input": "guide.hexical.patterns.great_spells.charm.4.input",
+      "op_id": "hexical:discharm",
+      "output": "",
+      "text": "guide.hexical.patterns.great_spells.charm.4.text",
+      "type": "hexcasting:pattern"
+    },
+    {
+      "condition": {
+        "advancement": "hexcasting:root",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "page_5",
+      "text": "guide.hexical.patterns.great_spells.charm.5.text",
+      "title": "",
+      "type": "modonomicon:text"
+    },
+    {
+      "condition": {
+        "advancement": "hexcasting:root",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "hexical:write_charmed",
+      "input": "guide.hexical.patterns.great_spells.charm.6.input",
+      "op_id": "hexical:write_charmed",
+      "output": "",
+      "text": "guide.hexical.patterns.great_spells.charm.6.text",
+      "type": "hexcasting:pattern"
+    },
+    {
+      "condition": {
+        "advancement": "hexcasting:root",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "hexical:read_charmed",
+      "input": "",
+      "op_id": "hexical:read_charmed",
+      "output": "guide.hexical.patterns.great_spells.charm.7.output",
+      "text": "guide.hexical.patterns.great_spells.charm.7.text",
+      "type": "hexcasting:pattern"
+    }
+  ],
+  "sort_number": 3,
+  "type": "modonomicon:content",
+  "x": 0,
+  "y": 0
+}

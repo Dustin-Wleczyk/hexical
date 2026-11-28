@@ -1,0 +1,44 @@
+{
+  "category": "hexcasting:specklikes",
+  "condition": {
+    "advancement": "hexcasting:root",
+    "flag": "",
+    "type": "hexcasting:guide_visibility"
+  },
+  "hide_while_locked": false,
+  "icon": {
+    "id": "minecraft:cobweb"
+  },
+  "id": "hexcasting:specklikes/hexical_patterns/spells/specklikes/meshes",
+  "name": "hexical.page.meshes.title",
+  "pages": [
+    {
+      "condition": {
+        "advancement": "hexcasting:root",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "page_0",
+      "text": "guide.hexical.patterns.spells.specklikes.meshes.0.text",
+      "title": "",
+      "type": "modonomicon:text"
+    },
+    {
+      "condition": {
+        "advancement": "hexcasting:root",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "hexical:conjure_mesh",
+      "input": "guide.hexical.patterns.spells.specklikes.meshes.1.input",
+      "op_id": "hexical:conjure_mesh",
+      "output": "guide.hexical.patterns.spells.specklikes.meshes.1.output",
+      "text": "guide.hexical.patterns.spells.specklikes.meshes.1.text",
+      "type": "hexcasting:pattern"
+    }
+  ],
+  "sort_number": 3,
+  "type": "modonomicon:content",
+  "x": 0,
+  "y": 0
+}

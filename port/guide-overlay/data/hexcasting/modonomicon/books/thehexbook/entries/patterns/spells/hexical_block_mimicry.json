@@ -1,0 +1,166 @@
+{
+  "category": "hexcasting:patterns/spells",
+  "condition": {
+    "advancement": "hexcasting:root",
+    "flag": "",
+    "type": "hexcasting:guide_visibility"
+  },
+  "hide_while_locked": false,
+  "icon": {
+    "id": "minecraft:dispenser"
+  },
+  "id": "hexcasting:patterns/spells/hexical_block_mimicry",
+  "name": "hexical.page.block_mimicry.title",
+  "pages": [
+    {
+      "condition": {
+        "advancement": "hexcasting:root",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "page_0",
+      "text": "guide.hexical.patterns.spells.block_mimicry.0.text",
+      "title": "",
+      "type": "modonomicon:text"
+    },
+    {
+      "condition": {
+        "advancement": "hexcasting:root",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "page_1",
+      "text": "guide.hexical.patterns.spells.block_mimicry.1.text",
+      "title": "",
+      "type": "modonomicon:text"
+    },
+    {
+      "condition": {
+        "advancement": "hexcasting:root",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "hexical:piston",
+      "input": "guide.hexical.patterns.spells.block_mimicry.2.input",
+      "op_id": "hexical:piston",
+      "output": "",
+      "text": "guide.hexical.patterns.spells.block_mimicry.2.text",
+      "type": "hexcasting:pattern"
+    },
+    {
+      "condition": {
+        "advancement": "hexcasting:root",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "page_3",
+      "text": "guide.hexical.patterns.spells.block_mimicry.3.text",
+      "title": "",
+      "type": "modonomicon:text"
+    },
+    {
+      "condition": {
+        "advancement": "hexcasting:root",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "hexical:dispense",
+      "input": "guide.hexical.patterns.spells.block_mimicry.4.input",
+      "op_id": "hexical:dispense",
+      "output": "",
+      "text": "guide.hexical.patterns.spells.block_mimicry.4.text",
+      "type": "hexcasting:pattern"
+    },
+    {
+      "condition": {
+        "advancement": "hexcasting:root",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "page_5",
+      "text": "guide.hexical.patterns.spells.block_mimicry.5.text",
+      "title": "",
+      "type": "modonomicon:text"
+    },
+    {
+      "condition": {
+        "advancement": "hexcasting:root",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "hexical:smelt",
+      "input": "guide.hexical.patterns.spells.block_mimicry.6.input",
+      "op_id": "hexical:smelt",
+      "output": "",
+      "text": "guide.hexical.patterns.spells.block_mimicry.6.text",
+      "type": "hexcasting:pattern"
+    },
+    {
+      "condition": {
+        "advancement": "hexcasting:root",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "hexical:roast",
+      "input": "guide.hexical.patterns.spells.block_mimicry.7.input",
+      "op_id": "hexical:roast",
+      "output": "",
+      "text": "guide.hexical.patterns.spells.block_mimicry.7.text",
+      "type": "hexcasting:pattern"
+    },
+    {
+      "condition": {
+        "advancement": "hexcasting:root",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "hexical:smoke",
+      "input": "guide.hexical.patterns.spells.block_mimicry.8.input",
+      "op_id": "hexical:smoke",
+      "output": "",
+      "text": "guide.hexical.patterns.spells.block_mimicry.8.text",
+      "type": "hexcasting:pattern"
+    },
+    {
+      "condition": {
+        "advancement": "hexcasting:root",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "hexical:blast",
+      "input": "guide.hexical.patterns.spells.block_mimicry.9.input",
+      "op_id": "hexical:blast",
+      "output": "",
+      "text": "guide.hexical.patterns.spells.block_mimicry.9.text",
+      "type": "hexcasting:pattern"
+    },
+    {
+      "condition": {
+        "advancement": "hexcasting:root",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "hexical:stonecut",
+      "input": "guide.hexical.patterns.spells.block_mimicry.10.input",
+      "op_id": "hexical:stonecut",
+      "output": "",
+      "text": "guide.hexical.patterns.spells.block_mimicry.10.text",
+      "type": "hexcasting:pattern"
+    },
+    {
+      "condition": {
+        "advancement": "hexcasting:root",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "page_11",
+      "text": "guide.hexical.patterns.spells.block_mimicry.11.text",
+      "title": "",
+      "type": "modonomicon:text"
+    }
+  ],
+  "sort_number": 30,
+  "type": "modonomicon:content",
+  "x": 0,
+  "y": 0
+}

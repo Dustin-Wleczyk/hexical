@@ -1,0 +1,18 @@
+{
+  "mapping": {
+    "B": {
+      "block": "minecraft:lever[facing=west]",
+      "type": "modonomicon:blockstate"
+    }
+  },
+  "pattern": {
+    "B": [
+      [
+        0,
+        0,
+        0
+      ]
+    ]
+  },
+  "type": "modonomicon:sparse"
+}

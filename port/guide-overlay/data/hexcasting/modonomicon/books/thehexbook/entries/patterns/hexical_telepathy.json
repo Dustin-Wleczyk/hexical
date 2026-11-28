@@ -1,0 +1,289 @@
+{
+  "category": "hexcasting:patterns",
+  "condition": {
+    "advancement": "hexcasting:root",
+    "flag": "",
+    "type": "hexcasting:guide_visibility"
+  },
+  "hide_while_locked": false,
+  "icon": {
+    "id": "minecraft:apple"
+  },
+  "id": "hexcasting:patterns/hexical_telepathy",
+  "name": "hexical.page.telepathy.title",
+  "pages": [
+    {
+      "condition": {
+        "advancement": "hexcasting:root",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "page_0",
+      "text": "guide.hexical.patterns.telepathy.0.text",
+      "title": "",
+      "type": "modonomicon:text"
+    },
+    {
+      "condition": {
+        "advancement": "hexcasting:root",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "hexical:get_telepathy",
+      "input": "",
+      "op_id": "hexical:get_telepathy",
+      "output": "guide.hexical.patterns.telepathy.1.output",
+      "text": "guide.hexical.patterns.telepathy.1.text",
+      "type": "hexcasting:pattern"
+    },
+    {
+      "condition": {
+        "advancement": "hexcasting:root",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "hexical:left_click",
+      "input": "",
+      "op_id": "hexical:left_click",
+      "output": "guide.hexical.patterns.telepathy.2.output",
+      "text": "guide.hexical.patterns.telepathy.2.text",
+      "type": "hexcasting:pattern"
+    },
+    {
+      "condition": {
+        "advancement": "hexcasting:root",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "hexical:right_click",
+      "input": "",
+      "op_id": "hexical:right_click",
+      "output": "guide.hexical.patterns.telepathy.3.output",
+      "text": "guide.hexical.patterns.telepathy.3.text",
+      "type": "hexcasting:pattern"
+    },
+    {
+      "condition": {
+        "advancement": "hexcasting:root",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "hexical:moving_up",
+      "input": "",
+      "op_id": "hexical:moving_up",
+      "output": "guide.hexical.patterns.telepathy.4.output",
+      "text": "guide.hexical.patterns.telepathy.4.text",
+      "type": "hexcasting:pattern"
+    },
+    {
+      "condition": {
+        "advancement": "hexcasting:root",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "hexical:moving_down",
+      "input": "",
+      "op_id": "hexical:moving_down",
+      "output": "guide.hexical.patterns.telepathy.5.output",
+      "text": "guide.hexical.patterns.telepathy.5.text",
+      "type": "hexcasting:pattern"
+    },
+    {
+      "condition": {
+        "advancement": "hexcasting:root",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "hexical:moving_left",
+      "input": "",
+      "op_id": "hexical:moving_left",
+      "output": "guide.hexical.patterns.telepathy.6.output",
+      "text": "guide.hexical.patterns.telepathy.6.text",
+      "type": "hexcasting:pattern"
+    },
+    {
+      "condition": {
+        "advancement": "hexcasting:root",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "hexical:moving_right",
+      "input": "",
+      "op_id": "hexical:moving_right",
+      "output": "guide.hexical.patterns.telepathy.7.output",
+      "text": "guide.hexical.patterns.telepathy.7.text",
+      "type": "hexcasting:pattern"
+    },
+    {
+      "condition": {
+        "advancement": "hexcasting:root",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "hexical:sneaking",
+      "input": "",
+      "op_id": "hexical:sneaking",
+      "output": "guide.hexical.patterns.telepathy.8.output",
+      "text": "guide.hexical.patterns.telepathy.8.text",
+      "type": "hexcasting:pattern"
+    },
+    {
+      "condition": {
+        "advancement": "hexcasting:root",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "hexical:sprinting",
+      "input": "",
+      "op_id": "hexical:sprinting",
+      "output": "guide.hexical.patterns.telepathy.9.output",
+      "text": "guide.hexical.patterns.telepathy.9.text",
+      "type": "hexcasting:pattern"
+    },
+    {
+      "condition": {
+        "advancement": "hexcasting:root",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "hexical:jumping",
+      "input": "",
+      "op_id": "hexical:jumping",
+      "output": "guide.hexical.patterns.telepathy.10.output",
+      "text": "guide.hexical.patterns.telepathy.10.text",
+      "type": "hexcasting:pattern"
+    },
+    {
+      "condition": {
+        "advancement": "hexcasting:root",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "hexical:scroll",
+      "input": "",
+      "op_id": "hexical:scroll",
+      "output": "guide.hexical.patterns.telepathy.11.output",
+      "text": "guide.hexical.patterns.telepathy.11.text",
+      "type": "hexcasting:pattern"
+    },
+    {
+      "condition": {
+        "advancement": "hexcasting:root",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "page_12",
+      "text": "guide.hexical.patterns.telepathy.12.text",
+      "title": "",
+      "type": "modonomicon:text"
+    },
+    {
+      "condition": {
+        "advancement": "hexcasting:root",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "hexical:left_click_other",
+      "input": "guide.hexical.patterns.telepathy.13.input",
+      "op_id": "hexical:left_click_other",
+      "output": "guide.hexical.patterns.telepathy.13.output",
+      "text": "guide.hexical.patterns.telepathy.13.text",
+      "type": "hexcasting:pattern"
+    },
+    {
+      "condition": {
+        "advancement": "hexcasting:root",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "hexical:right_click_other",
+      "input": "guide.hexical.patterns.telepathy.14.input",
+      "op_id": "hexical:right_click_other",
+      "output": "guide.hexical.patterns.telepathy.14.output",
+      "text": "guide.hexical.patterns.telepathy.14.text",
+      "type": "hexcasting:pattern"
+    },
+    {
+      "condition": {
+        "advancement": "hexcasting:root",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "hexical:moving_up_other",
+      "input": "guide.hexical.patterns.telepathy.15.input",
+      "op_id": "hexical:moving_up_other",
+      "output": "guide.hexical.patterns.telepathy.15.output",
+      "text": "guide.hexical.patterns.telepathy.15.text",
+      "type": "hexcasting:pattern"
+    },
+    {
+      "condition": {
+        "advancement": "hexcasting:root",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "hexical:moving_down_other",
+      "input": "guide.hexical.patterns.telepathy.16.input",
+      "op_id": "hexical:moving_down_other",
+      "output": "guide.hexical.patterns.telepathy.16.output",
+      "text": "guide.hexical.patterns.telepathy.16.text",
+      "type": "hexcasting:pattern"
+    },
+    {
+      "condition": {
+        "advancement": "hexcasting:root",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "hexical:moving_left_other",
+      "input": "guide.hexical.patterns.telepathy.17.input",
+      "op_id": "hexical:moving_left_other",
+      "output": "guide.hexical.patterns.telepathy.17.output",
+      "text": "guide.hexical.patterns.telepathy.17.text",
+      "type": "hexcasting:pattern"
+    },
+    {
+      "condition": {
+        "advancement": "hexcasting:root",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "hexical:moving_right_other",
+      "input": "guide.hexical.patterns.telepathy.18.input",
+      "op_id": "hexical:moving_right_other",
+      "output": "guide.hexical.patterns.telepathy.18.output",
+      "text": "guide.hexical.patterns.telepathy.18.text",
+      "type": "hexcasting:pattern"
+    },
+    {
+      "condition": {
+        "advancement": "hexcasting:root",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "hexical:jumping_other",
+      "input": "guide.hexical.patterns.telepathy.19.input",
+      "op_id": "hexical:jumping_other",
+      "output": "guide.hexical.patterns.telepathy.19.output",
+      "text": "guide.hexical.patterns.telepathy.19.text",
+      "type": "hexcasting:pattern"
+    },
+    {
+      "condition": {
+        "advancement": "hexcasting:root",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "hexical:sneaking_other",
+      "input": "guide.hexical.patterns.telepathy.20.input",
+      "op_id": "hexical:sneaking_other",
+      "output": "guide.hexical.patterns.telepathy.20.output",
+      "text": "guide.hexical.patterns.telepathy.20.text",
+      "type": "hexcasting:pattern"
+    }
+  ],
+  "sort_number": 7,
+  "type": "modonomicon:content",
+  "x": 0,
+  "y": 0
+}

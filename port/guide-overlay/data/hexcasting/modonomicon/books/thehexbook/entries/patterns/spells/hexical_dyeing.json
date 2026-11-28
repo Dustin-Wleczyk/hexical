@@ -1,0 +1,367 @@
+{
+  "category": "hexcasting:patterns/spells",
+  "condition": {
+    "advancement": "hexcasting:root",
+    "flag": "",
+    "type": "hexcasting:guide_visibility"
+  },
+  "hide_while_locked": false,
+  "icon": {
+    "id": "minecraft:red_dye"
+  },
+  "id": "hexcasting:patterns/spells/hexical_dyeing",
+  "name": "hexical.page.dyes.title",
+  "pages": [
+    {
+      "condition": {
+        "advancement": "hexcasting:root",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "page_0",
+      "text": "guide.hexical.patterns.spells.dyeing.0.text",
+      "title": "",
+      "type": "modonomicon:text"
+    },
+    {
+      "condition": {
+        "advancement": "hexcasting:root",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "hexical:get_dye",
+      "input": "guide.hexical.patterns.spells.dyeing.1.input",
+      "op_id": "hexical:get_dye",
+      "output": "guide.hexical.patterns.spells.dyeing.1.output",
+      "text": "guide.hexical.patterns.spells.dyeing.1.text",
+      "type": "hexcasting:pattern"
+    },
+    {
+      "condition": {
+        "advancement": "hexcasting:root",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "hexical:dye",
+      "input": "guide.hexical.patterns.spells.dyeing.2.input",
+      "op_id": "hexical:dye",
+      "output": "",
+      "text": "guide.hexical.patterns.spells.dyeing.2.text",
+      "type": "hexcasting:pattern"
+    },
+    {
+      "condition": {
+        "advancement": "hexcasting:root",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "hexical:translate_dye",
+      "input": "guide.hexical.patterns.spells.dyeing.3.input",
+      "op_id": "hexical:translate_dye",
+      "output": "guide.hexical.patterns.spells.dyeing.3.output",
+      "text": "guide.hexical.patterns.spells.dyeing.3.text",
+      "type": "hexcasting:pattern"
+    },
+    {
+      "condition": {
+        "advancement": "hexcasting:root",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "family": "hexical:dyeing/item/dye.json",
+      "id": "page_4",
+      "text": "guide.hexical.patterns.spells.dyeing.4.text",
+      "type": "hexical:dye_family"
+    },
+    {
+      "condition": {
+        "advancement": "hexcasting:root",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "family": "hexical:dyeing/item/pigment.json",
+      "id": "page_5",
+      "text": "guide.hexical.patterns.spells.dyeing.5.text",
+      "type": "hexical:dye_family"
+    },
+    {
+      "condition": {
+        "advancement": "hexcasting:root",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "family": "hexical:dyeing/block/bed.json",
+      "id": "page_6",
+      "text": "guide.hexical.patterns.spells.dyeing.6.text",
+      "type": "hexical:dye_family"
+    },
+    {
+      "condition": {
+        "advancement": "hexcasting:root",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "family": "hexical:dyeing/block/candle.json",
+      "id": "page_7",
+      "text": "guide.hexical.patterns.spells.dyeing.7.text",
+      "type": "hexical:dye_family"
+    },
+    {
+      "condition": {
+        "advancement": "hexcasting:root",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "family": "hexical:dyeing/block/candle_cake.json",
+      "id": "page_8",
+      "text": "guide.hexical.patterns.spells.dyeing.8.text",
+      "type": "hexical:dye_family"
+    },
+    {
+      "condition": {
+        "advancement": "hexcasting:root",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "family": "hexical:dyeing/block/carpet.json",
+      "id": "page_9",
+      "text": "guide.hexical.patterns.spells.dyeing.9.text",
+      "type": "hexical:dye_family"
+    },
+    {
+      "condition": {
+        "advancement": "hexcasting:root",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "family": "hexical:dyeing/block/carpeted_pedestal.json",
+      "id": "page_10",
+      "text": "guide.hexical.patterns.spells.dyeing.10.text",
+      "type": "hexical:dye_family"
+    },
+    {
+      "condition": {
+        "advancement": "hexcasting:root",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "family": "hexical:dyeing/block/concrete.json",
+      "id": "page_11",
+      "text": "guide.hexical.patterns.spells.dyeing.11.text",
+      "type": "hexical:dye_family"
+    },
+    {
+      "condition": {
+        "advancement": "hexcasting:root",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "family": "hexical:dyeing/block/concrete_powder.json",
+      "id": "page_12",
+      "text": "guide.hexical.patterns.spells.dyeing.12.text",
+      "type": "hexical:dye_family"
+    },
+    {
+      "condition": {
+        "advancement": "hexcasting:root",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "family": "hexical:dyeing/block/glazed_terracotta.json",
+      "id": "page_13",
+      "text": "guide.hexical.patterns.spells.dyeing.13.text",
+      "type": "hexical:dye_family"
+    },
+    {
+      "condition": {
+        "advancement": "hexcasting:root",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "family": "hexical:dyeing/block/sand.json",
+      "id": "page_14",
+      "text": "guide.hexical.patterns.spells.dyeing.14.text",
+      "type": "hexical:dye_family"
+    },
+    {
+      "condition": {
+        "advancement": "hexcasting:root",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "family": "hexical:dyeing/block/sandstone.json",
+      "id": "page_15",
+      "text": "guide.hexical.patterns.spells.dyeing.15.text",
+      "type": "hexical:dye_family"
+    },
+    {
+      "condition": {
+        "advancement": "hexcasting:root",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "family": "hexical:dyeing/block/cut_sandstone.json",
+      "id": "page_16",
+      "text": "guide.hexical.patterns.spells.dyeing.16.text",
+      "type": "hexical:dye_family"
+    },
+    {
+      "condition": {
+        "advancement": "hexcasting:root",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "family": "hexical:dyeing/block/smooth_sandstone.json",
+      "id": "page_17",
+      "text": "guide.hexical.patterns.spells.dyeing.17.text",
+      "type": "hexical:dye_family"
+    },
+    {
+      "condition": {
+        "advancement": "hexcasting:root",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "family": "hexical:dyeing/block/chiseled_sandstone.json",
+      "id": "page_18",
+      "text": "guide.hexical.patterns.spells.dyeing.18.text",
+      "type": "hexical:dye_family"
+    },
+    {
+      "condition": {
+        "advancement": "hexcasting:root",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "family": "hexical:dyeing/block/sandstone_slab.json",
+      "id": "page_19",
+      "text": "guide.hexical.patterns.spells.dyeing.19.text",
+      "type": "hexical:dye_family"
+    },
+    {
+      "condition": {
+        "advancement": "hexcasting:root",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "family": "hexical:dyeing/block/cut_sandstone_slab.json",
+      "id": "page_20",
+      "text": "guide.hexical.patterns.spells.dyeing.20.text",
+      "type": "hexical:dye_family"
+    },
+    {
+      "condition": {
+        "advancement": "hexcasting:root",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "family": "hexical:dyeing/block/smooth_sandstone_slab.json",
+      "id": "page_21",
+      "text": "guide.hexical.patterns.spells.dyeing.21.text",
+      "type": "hexical:dye_family"
+    },
+    {
+      "condition": {
+        "advancement": "hexcasting:root",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "family": "hexical:dyeing/block/sandstone_stairs.json",
+      "id": "page_22",
+      "text": "guide.hexical.patterns.spells.dyeing.22.text",
+      "type": "hexical:dye_family"
+    },
+    {
+      "condition": {
+        "advancement": "hexcasting:root",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "family": "hexical:dyeing/block/smooth_sandstone_stairs.json",
+      "id": "page_23",
+      "text": "guide.hexical.patterns.spells.dyeing.23.text",
+      "type": "hexical:dye_family"
+    },
+    {
+      "condition": {
+        "advancement": "hexcasting:root",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "family": "hexical:dyeing/block/sandstone_wall.json",
+      "id": "page_24",
+      "text": "guide.hexical.patterns.spells.dyeing.24.text",
+      "type": "hexical:dye_family"
+    },
+    {
+      "condition": {
+        "advancement": "hexcasting:root",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "family": "hexical:dyeing/block/shulker_box.json",
+      "id": "page_25",
+      "text": "guide.hexical.patterns.spells.dyeing.25.text",
+      "type": "hexical:dye_family"
+    },
+    {
+      "condition": {
+        "advancement": "hexcasting:root",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "family": "hexical:dyeing/block/stained_glass.json",
+      "id": "page_26",
+      "text": "guide.hexical.patterns.spells.dyeing.26.text",
+      "type": "hexical:dye_family"
+    },
+    {
+      "condition": {
+        "advancement": "hexcasting:root",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "family": "hexical:dyeing/block/stained_glass_pane.json",
+      "id": "page_27",
+      "text": "guide.hexical.patterns.spells.dyeing.27.text",
+      "type": "hexical:dye_family"
+    },
+    {
+      "condition": {
+        "advancement": "hexcasting:root",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "family": "hexical:dyeing/block/terracotta.json",
+      "id": "page_28",
+      "text": "guide.hexical.patterns.spells.dyeing.28.text",
+      "type": "hexical:dye_family"
+    },
+    {
+      "condition": {
+        "advancement": "hexcasting:root",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "family": "hexical:dyeing/block/tulip.json",
+      "id": "page_29",
+      "text": "guide.hexical.patterns.spells.dyeing.29.text",
+      "type": "hexical:dye_family"
+    },
+    {
+      "condition": {
+        "advancement": "hexcasting:root",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "family": "hexical:dyeing/block/wool.json",
+      "id": "page_30",
+      "text": "guide.hexical.patterns.spells.dyeing.30.text",
+      "type": "hexical:dye_family"
+    }
+  ],
+  "sort_number": 2,
+  "type": "modonomicon:content",
+  "x": 0,
+  "y": 0
+}

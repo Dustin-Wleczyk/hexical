@@ -1,0 +1,68 @@
+{
+  "category": "hexcasting:patterns/spells",
+  "condition": {
+    "advancement": "hexcasting:root",
+    "flag": "",
+    "type": "hexcasting:guide_visibility"
+  },
+  "hide_while_locked": false,
+  "icon": {
+    "id": "minecraft:pink_petals"
+  },
+  "id": "hexcasting:patterns/spells/hexical_lesser_sentinels",
+  "name": "hexical.page.lesser_sentinels.title",
+  "pages": [
+    {
+      "condition": {
+        "advancement": "hexcasting:root",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "page_0",
+      "text": "guide.hexical.patterns.spells.lesser_sentinels.0.text",
+      "title": "",
+      "type": "modonomicon:text"
+    },
+    {
+      "condition": {
+        "advancement": "hexcasting:root",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "page_1",
+      "text": "guide.hexical.patterns.spells.lesser_sentinels.1.text",
+      "title": "",
+      "type": "modonomicon:text"
+    },
+    {
+      "condition": {
+        "advancement": "hexcasting:root",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "hexical:set_lesser_sentinels",
+      "input": "guide.hexical.patterns.spells.lesser_sentinels.2.input",
+      "op_id": "hexical:set_lesser_sentinels",
+      "output": "",
+      "text": "guide.hexical.patterns.spells.lesser_sentinels.2.text",
+      "type": "hexcasting:pattern"
+    },
+    {
+      "condition": {
+        "advancement": "hexcasting:root",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "hexical:get_lesser_sentinels",
+      "input": "",
+      "op_id": "hexical:get_lesser_sentinels",
+      "output": "guide.hexical.patterns.spells.lesser_sentinels.3.output",
+      "text": "guide.hexical.patterns.spells.lesser_sentinels.3.text",
+      "type": "hexcasting:pattern"
+    }
+  ],
+  "sort_number": 30,
+  "type": "modonomicon:content",
+  "x": 0,
+  "y": 0
+}

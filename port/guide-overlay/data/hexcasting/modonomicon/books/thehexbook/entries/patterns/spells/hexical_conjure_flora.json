@@ -1,0 +1,655 @@
+{
+  "category": "hexcasting:patterns/spells",
+  "condition": {
+    "advancement": "hexcasting:root",
+    "flag": "",
+    "type": "hexcasting:guide_visibility"
+  },
+  "hide_while_locked": false,
+  "icon": {
+    "id": "minecraft:poppy"
+  },
+  "id": "hexcasting:patterns/spells/hexical_conjure_flora",
+  "name": "hexical.page.flora.title",
+  "pages": [
+    {
+      "condition": {
+        "advancement": "hexcasting:root",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "hexical:conjure_flora",
+      "input": "guide.hexical.patterns.spells.conjure_flora.0.input",
+      "op_id": "hexical:conjure_flora",
+      "output": "",
+      "text": "guide.hexical.patterns.spells.conjure_flora.0.text",
+      "type": "hexcasting:pattern"
+    },
+    {
+      "condition": {
+        "advancement": "hexcasting:root",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "page_1",
+      "text": "guide.hexical.patterns.spells.conjure_flora.1.text",
+      "title": "",
+      "type": "modonomicon:text"
+    },
+    {
+      "condition": {
+        "advancement": "hexcasting:root",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "page_2",
+      "text": "guide.hexical.patterns.spells.conjure_flora.2.text",
+      "title": "",
+      "type": "modonomicon:text"
+    },
+    {
+      "condition": {
+        "advancement": "hexcasting:root",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "page_3",
+      "recipe": "hexical:flora/pink_petals",
+      "text": "guide.hexical.patterns.spells.conjure_flora.3.text",
+      "title": "block.minecraft.pink_petals",
+      "type": "hexical:flora"
+    },
+    {
+      "condition": {
+        "advancement": "hexcasting:root",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "page_4",
+      "recipe": "hexical:flora/grass",
+      "text": "guide.hexical.patterns.spells.conjure_flora.4.text",
+      "title": "block.minecraft.short_grass",
+      "type": "hexical:flora"
+    },
+    {
+      "condition": {
+        "advancement": "hexcasting:root",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "page_5",
+      "recipe": "hexical:flora/tall_grass",
+      "text": "guide.hexical.patterns.spells.conjure_flora.5.text",
+      "title": "block.minecraft.tall_grass",
+      "type": "hexical:flora"
+    },
+    {
+      "condition": {
+        "advancement": "hexcasting:root",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "page_6",
+      "recipe": "hexical:flora/fern",
+      "text": "guide.hexical.patterns.spells.conjure_flora.6.text",
+      "title": "block.minecraft.fern",
+      "type": "hexical:flora"
+    },
+    {
+      "condition": {
+        "advancement": "hexcasting:root",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "page_7",
+      "recipe": "hexical:flora/large_fern",
+      "text": "guide.hexical.patterns.spells.conjure_flora.7.text",
+      "title": "block.minecraft.large_fern",
+      "type": "hexical:flora"
+    },
+    {
+      "condition": {
+        "advancement": "hexcasting:root",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "page_8",
+      "recipe": "hexical:flora/nether_sprouts",
+      "text": "guide.hexical.patterns.spells.conjure_flora.8.text",
+      "title": "block.minecraft.nether_sprouts",
+      "type": "hexical:flora"
+    },
+    {
+      "condition": {
+        "advancement": "hexcasting:root",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "page_9",
+      "recipe": "hexical:flora/seagrass",
+      "text": "guide.hexical.patterns.spells.conjure_flora.9.text",
+      "title": "block.minecraft.seagrass",
+      "type": "hexical:flora"
+    },
+    {
+      "condition": {
+        "advancement": "hexcasting:root",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "page_10",
+      "recipe": "hexical:flora/dandelion",
+      "text": "guide.hexical.patterns.spells.conjure_flora.10.text",
+      "title": "block.minecraft.dandelion",
+      "type": "hexical:flora"
+    },
+    {
+      "condition": {
+        "advancement": "hexcasting:root",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "page_11",
+      "recipe": "hexical:flora/poppy",
+      "text": "guide.hexical.patterns.spells.conjure_flora.11.text",
+      "title": "block.minecraft.poppy",
+      "type": "hexical:flora"
+    },
+    {
+      "condition": {
+        "advancement": "hexcasting:root",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "page_12",
+      "recipe": "hexical:flora/blue_orchid",
+      "text": "guide.hexical.patterns.spells.conjure_flora.12.text",
+      "title": "block.minecraft.blue_orchid",
+      "type": "hexical:flora"
+    },
+    {
+      "condition": {
+        "advancement": "hexcasting:root",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "page_13",
+      "recipe": "hexical:flora/allium",
+      "text": "guide.hexical.patterns.spells.conjure_flora.13.text",
+      "title": "block.minecraft.allium",
+      "type": "hexical:flora"
+    },
+    {
+      "condition": {
+        "advancement": "hexcasting:root",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "page_14",
+      "recipe": "hexical:flora/azure_bluet",
+      "text": "guide.hexical.patterns.spells.conjure_flora.14.text",
+      "title": "block.minecraft.azure_bluet",
+      "type": "hexical:flora"
+    },
+    {
+      "condition": {
+        "advancement": "hexcasting:root",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "page_15",
+      "recipe": "hexical:flora/red_tulip",
+      "text": "guide.hexical.patterns.spells.conjure_flora.15.text",
+      "title": "block.minecraft.red_tulip",
+      "type": "hexical:flora"
+    },
+    {
+      "condition": {
+        "advancement": "hexcasting:root",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "page_16",
+      "recipe": "hexical:flora/pink_tulip",
+      "text": "guide.hexical.patterns.spells.conjure_flora.16.text",
+      "title": "block.minecraft.pink_tulip",
+      "type": "hexical:flora"
+    },
+    {
+      "condition": {
+        "advancement": "hexcasting:root",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "page_17",
+      "recipe": "hexical:flora/orange_tulip",
+      "text": "guide.hexical.patterns.spells.conjure_flora.17.text",
+      "title": "block.minecraft.orange_tulip",
+      "type": "hexical:flora"
+    },
+    {
+      "condition": {
+        "advancement": "hexcasting:root",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "page_18",
+      "recipe": "hexical:flora/white_tulip",
+      "text": "guide.hexical.patterns.spells.conjure_flora.18.text",
+      "title": "block.minecraft.white_tulip",
+      "type": "hexical:flora"
+    },
+    {
+      "condition": {
+        "advancement": "hexcasting:root",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "page_19",
+      "recipe": "hexical:flora/oxeye_daisy",
+      "text": "guide.hexical.patterns.spells.conjure_flora.19.text",
+      "title": "block.minecraft.oxeye_daisy",
+      "type": "hexical:flora"
+    },
+    {
+      "condition": {
+        "advancement": "hexcasting:root",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "page_20",
+      "recipe": "hexical:flora/cornflower",
+      "text": "guide.hexical.patterns.spells.conjure_flora.20.text",
+      "title": "block.minecraft.cornflower",
+      "type": "hexical:flora"
+    },
+    {
+      "condition": {
+        "advancement": "hexcasting:root",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "page_21",
+      "recipe": "hexical:flora/lily_of_the_valley",
+      "text": "guide.hexical.patterns.spells.conjure_flora.21.text",
+      "title": "block.minecraft.lily_of_the_valley",
+      "type": "hexical:flora"
+    },
+    {
+      "condition": {
+        "advancement": "hexcasting:root",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "page_22",
+      "recipe": "hexical:flora/sunflower",
+      "text": "guide.hexical.patterns.spells.conjure_flora.22.text",
+      "title": "block.minecraft.sunflower",
+      "type": "hexical:flora"
+    },
+    {
+      "condition": {
+        "advancement": "hexcasting:root",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "page_23",
+      "recipe": "hexical:flora/rose_bush",
+      "text": "guide.hexical.patterns.spells.conjure_flora.23.text",
+      "title": "block.minecraft.rose_bush",
+      "type": "hexical:flora"
+    },
+    {
+      "condition": {
+        "advancement": "hexcasting:root",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "page_24",
+      "recipe": "hexical:flora/peony",
+      "text": "guide.hexical.patterns.spells.conjure_flora.24.text",
+      "title": "block.minecraft.peony",
+      "type": "hexical:flora"
+    },
+    {
+      "condition": {
+        "advancement": "hexcasting:root",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "page_25",
+      "recipe": "hexical:flora/lilac",
+      "text": "guide.hexical.patterns.spells.conjure_flora.25.text",
+      "title": "block.minecraft.lilac",
+      "type": "hexical:flora"
+    },
+    {
+      "condition": {
+        "advancement": "hexcasting:root",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "page_26",
+      "recipe": "hexical:flora/kelp",
+      "text": "guide.hexical.patterns.spells.conjure_flora.26.text",
+      "title": "block.minecraft.kelp",
+      "type": "hexical:flora"
+    },
+    {
+      "condition": {
+        "advancement": "hexcasting:root",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "page_27",
+      "recipe": "hexical:flora/red_mushroom",
+      "text": "guide.hexical.patterns.spells.conjure_flora.27.text",
+      "title": "block.minecraft.red_mushroom",
+      "type": "hexical:flora"
+    },
+    {
+      "condition": {
+        "advancement": "hexcasting:root",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "page_28",
+      "recipe": "hexical:flora/brown_mushroom",
+      "text": "guide.hexical.patterns.spells.conjure_flora.28.text",
+      "title": "block.minecraft.brown_mushroom",
+      "type": "hexical:flora"
+    },
+    {
+      "condition": {
+        "advancement": "hexcasting:root",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "page_29",
+      "recipe": "hexical:flora/crimson_fungus",
+      "text": "guide.hexical.patterns.spells.conjure_flora.29.text",
+      "title": "block.minecraft.crimson_fungus",
+      "type": "hexical:flora"
+    },
+    {
+      "condition": {
+        "advancement": "hexcasting:root",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "page_30",
+      "recipe": "hexical:flora/warped_fungus",
+      "text": "guide.hexical.patterns.spells.conjure_flora.30.text",
+      "title": "block.minecraft.warped_fungus",
+      "type": "hexical:flora"
+    },
+    {
+      "condition": {
+        "advancement": "hexcasting:root",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "page_31",
+      "recipe": "hexical:flora/crimson_roots",
+      "text": "guide.hexical.patterns.spells.conjure_flora.31.text",
+      "title": "block.minecraft.crimson_roots",
+      "type": "hexical:flora"
+    },
+    {
+      "condition": {
+        "advancement": "hexcasting:root",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "page_32",
+      "recipe": "hexical:flora/warped_roots",
+      "text": "guide.hexical.patterns.spells.conjure_flora.32.text",
+      "title": "block.minecraft.warped_roots",
+      "type": "hexical:flora"
+    },
+    {
+      "condition": {
+        "advancement": "hexcasting:root",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "page_33",
+      "recipe": "hexical:flora/sea_pickle",
+      "text": "guide.hexical.patterns.spells.conjure_flora.33.text",
+      "title": "block.minecraft.sea_pickle",
+      "type": "hexical:flora"
+    },
+    {
+      "condition": {
+        "advancement": "hexcasting:root",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "page_34",
+      "recipe": "hexical:flora/small_dripleaf",
+      "text": "guide.hexical.patterns.spells.conjure_flora.34.text",
+      "title": "block.minecraft.small_dripleaf",
+      "type": "hexical:flora"
+    },
+    {
+      "condition": {
+        "advancement": "hexcasting:root",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "page_35",
+      "recipe": "hexical:flora/big_dripleaf",
+      "text": "guide.hexical.patterns.spells.conjure_flora.35.text",
+      "title": "block.minecraft.big_dripleaf",
+      "type": "hexical:flora"
+    },
+    {
+      "condition": {
+        "advancement": "hexcasting:root",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "page_36",
+      "recipe": "hexical:flora/dead_bush",
+      "text": "guide.hexical.patterns.spells.conjure_flora.36.text",
+      "title": "block.minecraft.dead_bush",
+      "type": "hexical:flora"
+    },
+    {
+      "condition": {
+        "advancement": "hexcasting:root",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "page_37",
+      "recipe": "hexical:flora/nether_wart",
+      "text": "guide.hexical.patterns.spells.conjure_flora.37.text",
+      "title": "block.minecraft.nether_wart",
+      "type": "hexical:flora"
+    },
+    {
+      "condition": {
+        "advancement": "hexcasting:root",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "page_38",
+      "recipe": "hexical:flora/periwinkle",
+      "text": "guide.hexical.patterns.spells.conjure_flora.38.text",
+      "title": "block.hexical.periwinkle",
+      "type": "hexical:flora"
+    },
+    {
+      "condition": {
+        "advancement": "hexcasting:root",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "page_39",
+      "recipe": "hexical:flora/torchflower",
+      "text": "guide.hexical.patterns.spells.conjure_flora.39.text",
+      "title": "block.minecraft.torchflower",
+      "type": "hexical:flora"
+    },
+    {
+      "condition": {
+        "advancement": "hexcasting:root",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "page_40",
+      "recipe": "hexical:flora/pitcher_plant",
+      "text": "guide.hexical.patterns.spells.conjure_flora.40.text",
+      "title": "block.minecraft.pitcher_plant",
+      "type": "hexical:flora"
+    },
+    {
+      "condition": {
+        "advancement": "hexcasting:root",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "page_41",
+      "recipe": "hexical:flora/bamboo",
+      "text": "guide.hexical.patterns.spells.conjure_flora.41.text",
+      "title": "block.minecraft.bamboo",
+      "type": "hexical:flora"
+    },
+    {
+      "condition": {
+        "advancement": "hexcasting:root",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "page_42",
+      "recipe": "hexical:flora/acacia_sapling",
+      "text": "guide.hexical.patterns.spells.conjure_flora.42.text",
+      "title": "block.minecraft.acacia_sapling",
+      "type": "hexical:flora"
+    },
+    {
+      "condition": {
+        "advancement": "hexcasting:root",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "page_43",
+      "recipe": "hexical:flora/birch_sapling",
+      "text": "guide.hexical.patterns.spells.conjure_flora.43.text",
+      "title": "block.minecraft.birch_sapling",
+      "type": "hexical:flora"
+    },
+    {
+      "condition": {
+        "advancement": "hexcasting:root",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "page_44",
+      "recipe": "hexical:flora/cherry_sapling",
+      "text": "guide.hexical.patterns.spells.conjure_flora.44.text",
+      "title": "block.minecraft.cherry_sapling",
+      "type": "hexical:flora"
+    },
+    {
+      "condition": {
+        "advancement": "hexcasting:root",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "page_45",
+      "recipe": "hexical:flora/dark_oak_sapling",
+      "text": "guide.hexical.patterns.spells.conjure_flora.45.text",
+      "title": "block.minecraft.dark_oak_sapling",
+      "type": "hexical:flora"
+    },
+    {
+      "condition": {
+        "advancement": "hexcasting:root",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "page_46",
+      "recipe": "hexical:flora/jungle_sapling",
+      "text": "guide.hexical.patterns.spells.conjure_flora.46.text",
+      "title": "block.minecraft.jungle_sapling",
+      "type": "hexical:flora"
+    },
+    {
+      "condition": {
+        "advancement": "hexcasting:root",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "page_47",
+      "recipe": "hexical:flora/oak_sapling",
+      "text": "guide.hexical.patterns.spells.conjure_flora.47.text",
+      "title": "block.minecraft.oak_sapling",
+      "type": "hexical:flora"
+    },
+    {
+      "condition": {
+        "advancement": "hexcasting:root",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "page_48",
+      "recipe": "hexical:flora/spruce_sapling",
+      "text": "guide.hexical.patterns.spells.conjure_flora.48.text",
+      "title": "block.minecraft.spruce_sapling",
+      "type": "hexical:flora"
+    },
+    {
+      "condition": {
+        "advancement": "hexcasting:root",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "page_49",
+      "recipe": "hexical:flora/mangrove_propagule",
+      "text": "guide.hexical.patterns.spells.conjure_flora.49.text",
+      "title": "block.minecraft.mangrove_propagule",
+      "type": "hexical:flora"
+    },
+    {
+      "condition": {
+        "advancement": "hexcasting:root",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "page_50",
+      "recipe": "hexical:flora/sugar_cane",
+      "text": "guide.hexical.patterns.spells.conjure_flora.50.text",
+      "title": "block.minecraft.sugar_cane",
+      "type": "hexical:flora"
+    },
+    {
+      "condition": {
+        "advancement": "hexcasting:root",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "page_51",
+      "recipe": "hexical:flora/wither_rose",
+      "text": "guide.hexical.patterns.spells.conjure_flora.51.text",
+      "title": "block.minecraft.wither_rose",
+      "type": "hexical:flora"
+    },
+    {
+      "condition": {
+        "advancement": "hexcasting:root",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "page_52",
+      "recipe": "hexical:flora/cactus",
+      "text": "guide.hexical.patterns.spells.conjure_flora.52.text",
+      "title": "block.minecraft.cactus",
+      "type": "hexical:flora"
+    }
+  ],
+  "sort_number": 10,
+  "type": "modonomicon:content",
+  "x": 0,
+  "y": 0
+}

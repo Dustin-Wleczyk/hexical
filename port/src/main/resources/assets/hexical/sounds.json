@@ -1,0 +1,77 @@
+{
+  "sudden_realization": {
+    "subtitle": "subtitles.hexical.sudden_realization",
+    "sounds": [
+      "minecraft:random/pop"
+    ]
+  },
+  "replenish_air": {
+    "subtitle": "subtitles.hexical.replenish_air",
+    "sounds": [
+      {
+        "name": "minecraft:mob/pufferfish/blow_up1",
+        "volume": 0.45
+      },
+      {
+        "name": "minecraft:mob/pufferfish/blow_up2",
+        "volume": 0.45
+      }
+    ]
+  },
+  "evoking_murmur": {
+    "subtitle": "subtitles.hexical.evoking_murmur",
+    "sounds": [
+      "minecraft:mob/evocation_illager/prepare_wololo"
+    ]
+  },
+  "magic_wooshes": {
+    "subtitle": "subtitles.hexical.magic_wooshes",
+    "sounds": [
+      "minecraft:mob/evocation_illager/cast1",
+      "minecraft:mob/evocation_illager/cast2"
+    ]
+  },
+  "handbell_chimes": {
+    "subtitle": "subtitles.hexical.handbell_chimes",
+    "sounds": [
+      "hexical:handbell"
+    ]
+  },
+  "lamp_activate": {
+    "subtitle": "subtitles.hexical.lamp_activate",
+    "sounds": [
+      "hexical:lamp_activate"
+    ]
+  },
+  "lamp_deactivate": {
+    "subtitle": "subtitles.hexical.lamp_deactivate",
+    "sounds": [
+      "hexical:lamp_deactivate"
+    ]
+  },
+  "babelbug_chirps": {
+    "subtitle": "subtitles.hexical.babelbug_chirps",
+    "sounds": [
+      "hexical:babelbug_chirps_0",
+      "hexical:babelbug_chirps_1",
+      "hexical:babelbug_chirps_2",
+      "hexical:babelbug_chirps_3",
+      "hexical:babelbug_chirps_4"
+    ]
+  },
+  "amethyst_melt": {
+    "subtitle": "subtitles.hexical.amethyst_melt",
+    "sounds": [
+      "minecraft:liquid/lavapop"
+    ]
+  },
+  "item_dunks": {
+    "subtitle": "subtitles.hexical.item_dunks",
+    "sounds": [
+      "minecraft:item/bottle/fill1",
+      "minecraft:item/bottle/fill2",
+      "minecraft:item/bottle/fill3",
+      "minecraft:item/bottle/fill4"
+    ]
+  }
+}

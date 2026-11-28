@@ -1,0 +1,9 @@
+{
+  "values": [
+    "#minecraft:wool",
+    {
+      "id": "#c:wools",
+      "required": false
+    }
+  ]
+}

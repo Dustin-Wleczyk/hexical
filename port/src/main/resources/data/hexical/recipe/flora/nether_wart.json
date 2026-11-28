@@ -1,0 +1,10 @@
+{
+  "type": "hexical:conjure_flora",
+  "block": {
+    "id": "minecraft:nether_wart",
+    "properties": {
+      "age": "0"
+    }
+  },
+  "cost": 7500
+}

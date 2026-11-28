@@ -1,0 +1,44 @@
+{
+  "category": "hexcasting:patterns/spells",
+  "condition": {
+    "advancement": "hexcasting:enlightenment",
+    "flag": "",
+    "type": "hexcasting:guide_visibility"
+  },
+  "hide_while_locked": false,
+  "icon": {
+    "id": "minecraft:wither_rose"
+  },
+  "id": "hexcasting:patterns/spells/hexical_horrible",
+  "name": "hexical.page.horrible.title",
+  "pages": [
+    {
+      "condition": {
+        "advancement": "hexcasting:enlightenment",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "page_0",
+      "text": "guide.hexical.patterns.spells.horrible.0.text",
+      "title": "",
+      "type": "modonomicon:text"
+    },
+    {
+      "condition": {
+        "advancement": "hexcasting:enlightenment",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "hexical:horrible",
+      "input": "guide.hexical.patterns.spells.horrible.1.input",
+      "op_id": "hexical:horrible",
+      "output": "",
+      "text": "guide.hexical.patterns.spells.horrible.1.text",
+      "type": "hexcasting:pattern"
+    }
+  ],
+  "sort_number": 100,
+  "type": "modonomicon:content",
+  "x": 0,
+  "y": 0
+}

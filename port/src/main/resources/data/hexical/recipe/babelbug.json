@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "key": {
+    "A": "hexcasting:amethyst_dust",
+    "C": "minecraft:copper_ingot",
+    "S": "minecraft:sculk_sensor"
+  },
+  "pattern": [
+    "A A",
+    "CSC",
+    " C "
+  ],
+  "result": {
+    "id": "hexical:babelbug"
+  }
+}

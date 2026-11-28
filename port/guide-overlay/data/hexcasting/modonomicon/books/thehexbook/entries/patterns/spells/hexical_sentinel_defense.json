@@ -1,0 +1,68 @@
+{
+  "category": "hexcasting:patterns/spells",
+  "condition": {
+    "advancement": "hexcasting:root",
+    "flag": "",
+    "type": "hexcasting:guide_visibility"
+  },
+  "hide_while_locked": false,
+  "icon": {
+    "id": "minecraft:iron_sword"
+  },
+  "id": "hexcasting:patterns/spells/hexical_sentinel_defense",
+  "name": "hexical.page.sentinel_defense.title",
+  "pages": [
+    {
+      "condition": {
+        "advancement": "hexcasting:root",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "page_0",
+      "text": "guide.hexical.patterns.spells.sentinel_defense.0.text",
+      "title": "",
+      "type": "modonomicon:text"
+    },
+    {
+      "condition": {
+        "advancement": "hexcasting:root",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "page_1",
+      "text": "guide.hexical.patterns.spells.sentinel_defense.1.text",
+      "title": "",
+      "type": "modonomicon:text"
+    },
+    {
+      "condition": {
+        "advancement": "hexcasting:root",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "hexical:hunt_sentinel",
+      "input": "guide.hexical.patterns.spells.sentinel_defense.2.input",
+      "op_id": "hexical:hunt_sentinel",
+      "output": "guide.hexical.patterns.spells.sentinel_defense.2.output",
+      "text": "guide.hexical.patterns.spells.sentinel_defense.2.text",
+      "type": "hexcasting:pattern"
+    },
+    {
+      "condition": {
+        "advancement": "hexcasting:root",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "hexical:exorcise_sentinel",
+      "input": "guide.hexical.patterns.spells.sentinel_defense.3.input",
+      "op_id": "hexical:exorcise_sentinel",
+      "output": "",
+      "text": "guide.hexical.patterns.spells.sentinel_defense.3.text",
+      "type": "hexcasting:pattern"
+    }
+  ],
+  "sort_number": 30,
+  "type": "modonomicon:content",
+  "x": 0,
+  "y": 0
+}

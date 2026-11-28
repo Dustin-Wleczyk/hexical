@@ -1,0 +1,19 @@
+{
+  "black": "minecraft:black_terracotta",
+  "blue": "minecraft:blue_terracotta",
+  "brown": "minecraft:brown_terracotta",
+  "cyan": "minecraft:cyan_terracotta",
+  "gray": "minecraft:gray_terracotta",
+  "green": "minecraft:green_terracotta",
+  "light_blue": "minecraft:light_blue_terracotta",
+  "light_gray": "minecraft:light_gray_terracotta",
+  "lime": "minecraft:lime_terracotta",
+  "magenta": "minecraft:magenta_terracotta",
+  "orange": "minecraft:orange_terracotta",
+  "pink": "minecraft:pink_terracotta",
+  "purple": "minecraft:purple_terracotta",
+  "red": "minecraft:red_terracotta",
+  "uncolored": "minecraft:terracotta",
+  "white": "minecraft:white_terracotta",
+  "yellow": "minecraft:yellow_terracotta"
+}

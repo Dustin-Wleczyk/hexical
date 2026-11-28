@@ -1,0 +1,220 @@
+{
+  "category": "hexcasting:patterns/spells",
+  "condition": {
+    "advancement": "hexcasting:root",
+    "flag": "",
+    "type": "hexcasting:guide_visibility"
+  },
+  "hide_while_locked": false,
+  "icon": {
+    "id": "minecraft:lapis_lazuli"
+  },
+  "id": "hexcasting:patterns/spells/hexical_prestidigitation",
+  "name": "hexcasting.action.hexical:prestidigitation",
+  "pages": [
+    {
+      "condition": {
+        "advancement": "hexcasting:root",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "page_0",
+      "text": "guide.hexical.patterns.spells.prestidigitation.0.text",
+      "title": "",
+      "type": "modonomicon:text"
+    },
+    {
+      "condition": {
+        "advancement": "hexcasting:root",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "hexical:prestidigitation",
+      "input": "guide.hexical.patterns.spells.prestidigitation.1.input",
+      "op_id": "hexical:prestidigitation",
+      "output": "",
+      "text": "guide.hexical.patterns.spells.prestidigitation.1.text",
+      "type": "hexcasting:pattern"
+    },
+    {
+      "condition": {
+        "advancement": "hexcasting:root",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "page_2",
+      "text": "guide.hexical.patterns.spells.prestidigitation.2.text",
+      "title": "",
+      "type": "modonomicon:text"
+    },
+    {
+      "condition": {
+        "advancement": "hexcasting:root",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "page_3",
+      "text": "guide.hexical.patterns.spells.prestidigitation.3.text",
+      "title": "",
+      "type": "modonomicon:text"
+    },
+    {
+      "condition": {
+        "advancement": "hexcasting:root",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "page_4",
+      "text": "guide.hexical.patterns.spells.prestidigitation.4.text",
+      "title": "",
+      "type": "modonomicon:text"
+    },
+    {
+      "condition": {
+        "advancement": "hexcasting:root",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "entity_id": "minecraft:sheep",
+      "entity_name": "entity.minecraft.sheep",
+      "id": "page_5",
+      "scale": 0.5,
+      "text": "guide.hexical.patterns.spells.prestidigitation.5.text",
+      "type": "modonomicon:entity"
+    },
+    {
+      "condition": {
+        "advancement": "hexcasting:root",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "entity_id": "minecraft:creeper",
+      "entity_name": "entity.minecraft.creeper",
+      "id": "page_6",
+      "scale": 0.5,
+      "text": "guide.hexical.patterns.spells.prestidigitation.6.text",
+      "type": "modonomicon:entity"
+    },
+    {
+      "condition": {
+        "advancement": "hexcasting:root",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "entity_id": "minecraft:squid",
+      "entity_name": "entity.minecraft.squid",
+      "id": "page_7",
+      "scale": 0.3,
+      "text": "guide.hexical.patterns.spells.prestidigitation.7.text",
+      "type": "modonomicon:entity"
+    },
+    {
+      "condition": {
+        "advancement": "hexcasting:root",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "entity_id": "minecraft:glow_squid",
+      "entity_name": "entity.minecraft.glow_squid",
+      "id": "page_8",
+      "scale": 0.3,
+      "text": "guide.hexical.patterns.spells.prestidigitation.8.text",
+      "type": "modonomicon:entity"
+    },
+    {
+      "condition": {
+        "advancement": "hexcasting:root",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "entity_id": "minecraft:panda",
+      "entity_name": "entity.minecraft.panda",
+      "id": "page_9",
+      "scale": 0.5,
+      "text": "guide.hexical.patterns.spells.prestidigitation.9.text",
+      "type": "modonomicon:entity"
+    },
+    {
+      "condition": {
+        "advancement": "hexcasting:root",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "page_10",
+      "multiblock_id": "hexical:guide/patterns/spells/prestidigitation/10",
+      "multiblock_name": "block.minecraft.lever",
+      "show_visualize_button": false,
+      "text": "guide.hexical.patterns.spells.prestidigitation.10.text",
+      "type": "modonomicon:multiblock"
+    },
+    {
+      "condition": {
+        "advancement": "hexcasting:root",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "page_11",
+      "multiblock_id": "hexical:guide/patterns/spells/prestidigitation/11",
+      "multiblock_name": "block.minecraft.redstone_lamp",
+      "show_visualize_button": false,
+      "text": "guide.hexical.patterns.spells.prestidigitation.11.text",
+      "type": "modonomicon:multiblock"
+    },
+    {
+      "condition": {
+        "advancement": "hexcasting:root",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "page_12",
+      "multiblock_id": "hexical:guide/patterns/spells/prestidigitation/12",
+      "multiblock_name": "block.minecraft.tnt",
+      "show_visualize_button": false,
+      "text": "guide.hexical.patterns.spells.prestidigitation.12.text",
+      "type": "modonomicon:multiblock"
+    },
+    {
+      "condition": {
+        "advancement": "hexcasting:root",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "page_13",
+      "multiblock_id": "hexical:guide/patterns/spells/prestidigitation/13",
+      "multiblock_name": "block.minecraft.pumpkin",
+      "show_visualize_button": false,
+      "text": "guide.hexical.patterns.spells.prestidigitation.13.text",
+      "type": "modonomicon:multiblock"
+    },
+    {
+      "condition": {
+        "advancement": "hexcasting:root",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "page_14",
+      "multiblock_id": "hexical:guide/patterns/spells/prestidigitation/14",
+      "multiblock_name": "block.minecraft.note_block",
+      "show_visualize_button": false,
+      "text": "guide.hexical.patterns.spells.prestidigitation.14.text",
+      "type": "modonomicon:multiblock"
+    },
+    {
+      "condition": {
+        "advancement": "hexcasting:root",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "page_15",
+      "multiblock_id": "hexical:guide/patterns/spells/prestidigitation/15",
+      "multiblock_name": "block.minecraft.cauldron",
+      "show_visualize_button": false,
+      "text": "guide.hexical.patterns.spells.prestidigitation.15.text",
+      "type": "modonomicon:multiblock"
+    }
+  ],
+  "sort_number": 2,
+  "type": "modonomicon:content",
+  "x": 0,
+  "y": 0
+}

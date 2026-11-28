@@ -1,0 +1,94 @@
+{
+  "category": "hexcasting:patterns/spells",
+  "condition": {
+    "advancement": "hexcasting:root",
+    "flag": "",
+    "type": "hexcasting:guide_visibility"
+  },
+  "hide_while_locked": false,
+  "icon": {
+    "id": "minecraft:item_frame"
+  },
+  "id": "hexcasting:patterns/spells/hexical_personal_inventory",
+  "name": "hexical.page.personal_inventory.title",
+  "pages": [
+    {
+      "condition": {
+        "advancement": "hexcasting:root",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "page_0",
+      "text": "guide.hexical.patterns.spells.personal_inventory.0.text",
+      "title": "",
+      "type": "modonomicon:text"
+    },
+    {
+      "condition": {
+        "advancement": "hexcasting:root",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "hexical:list_possessions",
+      "input": "",
+      "op_id": "hexical:list_possessions",
+      "output": "guide.hexical.patterns.spells.personal_inventory.1.output",
+      "text": "guide.hexical.patterns.spells.personal_inventory.1.text",
+      "type": "hexcasting:pattern"
+    },
+    {
+      "condition": {
+        "advancement": "hexcasting:root",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "page_2",
+      "text": "guide.hexical.patterns.spells.personal_inventory.2.text",
+      "title": "",
+      "type": "modonomicon:text"
+    },
+    {
+      "condition": {
+        "advancement": "hexcasting:root",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "hexical:move_item",
+      "input": "guide.hexical.patterns.spells.personal_inventory.3.input",
+      "op_id": "hexical:move_item",
+      "output": "guide.hexical.patterns.spells.personal_inventory.3.output",
+      "text": "guide.hexical.patterns.spells.personal_inventory.3.text",
+      "type": "hexcasting:pattern"
+    },
+    {
+      "condition": {
+        "advancement": "hexcasting:root",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "hexical:absorb_item",
+      "input": "guide.hexical.patterns.spells.personal_inventory.4.input",
+      "op_id": "hexical:absorb_item",
+      "output": "guide.hexical.patterns.spells.personal_inventory.4.output",
+      "text": "guide.hexical.patterns.spells.personal_inventory.4.text",
+      "type": "hexcasting:pattern"
+    },
+    {
+      "condition": {
+        "advancement": "hexcasting:root",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "hexical:expel_item",
+      "input": "guide.hexical.patterns.spells.personal_inventory.5.input",
+      "op_id": "hexical:expel_item",
+      "output": "guide.hexical.patterns.spells.personal_inventory.5.output",
+      "text": "guide.hexical.patterns.spells.personal_inventory.5.text",
+      "type": "hexcasting:pattern"
+    }
+  ],
+  "sort_number": 30,
+  "type": "modonomicon:content",
+  "x": 0,
+  "y": 0
+}

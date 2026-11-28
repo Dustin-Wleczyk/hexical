@@ -1,0 +1,103 @@
+{
+  "category": "hexcasting:items",
+  "condition": {
+    "advancement": "hexcasting:root",
+    "flag": "",
+    "type": "hexcasting:guide_visibility"
+  },
+  "hide_while_locked": false,
+  "icon": {
+    "id": "hexical:gold_driver_dot"
+  },
+  "id": "hexcasting:items/hexical_driver_dot",
+  "name": "hexical.page.driver_dot.title",
+  "pages": [
+    {
+      "condition": {
+        "advancement": "hexcasting:root",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "page_0",
+      "text": "guide.hexical.items.driver_dot.0.text",
+      "title": "",
+      "type": "modonomicon:text"
+    },
+    {
+      "condition": {
+        "advancement": "hexcasting:root",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "hexical:program_driver",
+      "input": "guide.hexical.items.driver_dot.1.input",
+      "op_id": "hexical:program_driver",
+      "output": "",
+      "text": "guide.hexical.items.driver_dot.1.text",
+      "type": "hexcasting:pattern"
+    },
+    {
+      "condition": {
+        "advancement": "hexcasting:root",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "page_2",
+      "recipe": "hexical:copper_driver_dot",
+      "text": "guide.hexical.items.driver_dot.2.text",
+      "title": "guide.hexical.items.driver_dot.2.title",
+      "type": "hexical:transmuting"
+    },
+    {
+      "condition": {
+        "advancement": "hexcasting:root",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "page_3",
+      "recipe": "hexical:iron_driver_dot",
+      "text": "guide.hexical.items.driver_dot.3.text",
+      "title": "guide.hexical.items.driver_dot.3.title",
+      "type": "hexical:transmuting"
+    },
+    {
+      "condition": {
+        "advancement": "hexcasting:root",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "page_4",
+      "recipe": "hexical:gold_driver_dot",
+      "text": "guide.hexical.items.driver_dot.4.text",
+      "title": "guide.hexical.items.driver_dot.4.title",
+      "type": "hexical:transmuting"
+    },
+    {
+      "condition": {
+        "advancement": "hexcasting:root",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "page_5",
+      "recipe": "hexical:netherite_driver_dot",
+      "text": "guide.hexical.items.driver_dot.5.text",
+      "title": "guide.hexical.items.driver_dot.5.title",
+      "type": "hexical:transmuting"
+    },
+    {
+      "condition": {
+        "advancement": "hexcasting:root",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "page_6",
+      "text": "guide.hexical.items.driver_dot.6.text",
+      "title": "",
+      "type": "modonomicon:text"
+    }
+  ],
+  "sort_number": 3,
+  "type": "modonomicon:content",
+  "x": 0,
+  "y": 0
+}

@@ -1,0 +1,18 @@
+{
+  "mapping": {
+    "B": {
+      "block": "minecraft:redstone_lamp",
+      "type": "modonomicon:blockstate"
+    }
+  },
+  "pattern": {
+    "B": [
+      [
+        0,
+        0,
+        0
+      ]
+    ]
+  },
+  "type": "modonomicon:sparse"
+}

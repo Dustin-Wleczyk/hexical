@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "BHB",
+    "S S",
+    "BBB"
+  ],
+  "key": {
+    "S": "hexcasting:slate",
+    "B": "hexcasting:slate_block",
+    "H": "minecraft:hopper"
+  },
+  "result": {
+    "id": "hexical:pedestal"
+  }
+}

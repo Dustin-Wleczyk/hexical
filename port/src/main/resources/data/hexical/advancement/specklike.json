@@ -1,0 +1,30 @@
+{
+  "parent": "hexcasting:root",
+  "criteria": {
+    "specklike": {
+      "conditions": {},
+      "trigger": "hexical:specklike"
+    }
+  },
+  "display": {
+    "announce_to_chat": true,
+    "description": {
+      "translate": "advancements.hexical.specklike.description"
+    },
+    "frame": "task",
+    "hidden": false,
+    "icon": {
+      "id": "minecraft:beacon"
+    },
+    "show_toast": true,
+    "title": {
+      "translate": "advancements.hexical.specklike.title"
+    }
+  },
+  "requirements": [
+    [
+      "specklike"
+    ]
+  ],
+  "sends_telemetry_event": true
+}

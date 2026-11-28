@@ -1,0 +1,16 @@
+{
+  "model": {
+    "type": "hexical:animated_media_jar",
+    "model": {
+      "type": "minecraft:composite",
+      "models": [
+        {"type": "minecraft:model", "model": "hexical:item/media_jar"},
+        {
+          "type": "minecraft:special",
+          "base": "hexical:item/media_jar",
+          "model": {"type": "hexical:media_jar_fluid"}
+        }
+      ]
+    }
+  }
+}

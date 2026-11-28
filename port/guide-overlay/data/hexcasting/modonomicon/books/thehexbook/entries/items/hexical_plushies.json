@@ -1,0 +1,129 @@
+{
+  "category": "hexcasting:items",
+  "condition": {
+    "advancement": "hexcasting:root",
+    "flag": "",
+    "type": "hexcasting:guide_visibility"
+  },
+  "hide_while_locked": false,
+  "icon": {
+    "id": "hexical:plush_hexxy"
+  },
+  "id": "hexcasting:items/hexical_plushies",
+  "name": "hexical.page.plushies.title",
+  "pages": [
+    {
+      "condition": {
+        "advancement": "hexcasting:root",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "page_0",
+      "text": "guide.hexical.items.plushies.0.text",
+      "title": "guide.hexical.items.plushies.0.title",
+      "type": "modonomicon:text"
+    },
+    {
+      "condition": {
+        "advancement": "hexcasting:root",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "page_1",
+      "item": {
+        "id": "hexical:plush_hexxy"
+      },
+      "text": "guide.hexical.items.plushies.1.text",
+      "title": "",
+      "type": "modonomicon:spotlight"
+    },
+    {
+      "condition": {
+        "advancement": "hexcasting:root",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "page_2",
+      "item": {
+        "id": "hexical:plush_thothy"
+      },
+      "text": "guide.hexical.items.plushies.2.text",
+      "title": "",
+      "type": "modonomicon:spotlight"
+    },
+    {
+      "condition": {
+        "advancement": "hexcasting:root",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "page_3",
+      "item": {
+        "id": "hexical:plush_irissy"
+      },
+      "text": "guide.hexical.items.plushies.3.text",
+      "title": "",
+      "type": "modonomicon:spotlight"
+    },
+    {
+      "condition": {
+        "advancement": "hexcasting:root",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "page_4",
+      "item": {
+        "id": "hexical:plush_trixxy"
+      },
+      "text": "guide.hexical.items.plushies.4.text",
+      "title": "",
+      "type": "modonomicon:spotlight"
+    },
+    {
+      "condition": {
+        "advancement": "hexcasting:root",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "page_5",
+      "item": {
+        "id": "hexical:plush_quadxxy"
+      },
+      "text": "guide.hexical.items.plushies.5.text",
+      "title": "",
+      "type": "modonomicon:spotlight"
+    },
+    {
+      "condition": {
+        "advancement": "hexcasting:root",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "page_6",
+      "item": {
+        "id": "hexical:plush_pentxxy"
+      },
+      "text": "guide.hexical.items.plushies.6.text",
+      "title": "",
+      "type": "modonomicon:spotlight"
+    },
+    {
+      "condition": {
+        "advancement": "hexcasting:root",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "page_7",
+      "item": {
+        "id": "hexical:plush_flexxy"
+      },
+      "text": "guide.hexical.items.plushies.7.text",
+      "title": "",
+      "type": "modonomicon:spotlight"
+    }
+  ],
+  "sort_number": 8,
+  "type": "modonomicon:content",
+  "x": 0,
+  "y": 0
+}

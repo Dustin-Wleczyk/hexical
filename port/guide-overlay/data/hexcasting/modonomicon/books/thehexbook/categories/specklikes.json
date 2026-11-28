@@ -1,0 +1,12 @@
+{
+  "condition": {
+    "type": "modonomicon:none"
+  },
+  "description": "guide.hexical.specklikes.0.category_description",
+  "display_mode": "index",
+  "icon": {
+    "id": "minecraft:beacon"
+  },
+  "name": "hexical.category.specklikes",
+  "sort_number": 2
+}

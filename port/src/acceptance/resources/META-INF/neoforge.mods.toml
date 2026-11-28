@@ -1,0 +1,13 @@
+modLoader="javafml"
+loaderVersion="[4,)"
+license="MIT"
+[[mods]]
+modId="hexical_acceptance"
+version="1"
+displayName="Hexical Acceptance"
+[[dependencies.hexical_acceptance]]
+modId="hexical"
+type="required"
+versionRange="[2.0.0+26.3.1]"
+ordering="AFTER"
+side="SERVER"

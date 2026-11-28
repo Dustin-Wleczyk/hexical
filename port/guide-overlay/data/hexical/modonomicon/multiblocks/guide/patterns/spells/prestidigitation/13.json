@@ -1,0 +1,18 @@
+{
+  "mapping": {
+    "B": {
+      "block": "minecraft:pumpkin",
+      "type": "modonomicon:blockstate"
+    }
+  },
+  "pattern": {
+    "B": [
+      [
+        0,
+        0,
+        0
+      ]
+    ]
+  },
+  "type": "modonomicon:sparse"
+}

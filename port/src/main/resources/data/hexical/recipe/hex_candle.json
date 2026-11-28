@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "group": "dyed_candle",
+  "ingredients": [
+    "minecraft:candle",
+    "hexcasting:amethyst_dust"
+  ],
+  "result": {
+    "id": "hexical:hex_candle"
+  }
+}

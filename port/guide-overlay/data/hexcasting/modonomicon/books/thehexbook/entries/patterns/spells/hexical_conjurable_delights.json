@@ -1,0 +1,92 @@
+{
+  "category": "hexcasting:patterns/spells",
+  "condition": {
+    "advancement": "hexcasting:root",
+    "flag": "",
+    "type": "hexcasting:guide_visibility"
+  },
+  "hide_while_locked": false,
+  "icon": {
+    "id": "hexical:hex_gummy"
+  },
+  "id": "hexcasting:patterns/spells/hexical_conjurable_delights",
+  "name": "hexical.page.conjurable_delights.title",
+  "pages": [
+    {
+      "condition": {
+        "advancement": "hexcasting:root",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "page_0",
+      "text": "guide.hexical.patterns.spells.conjurable_delights.0.text",
+      "title": "",
+      "type": "modonomicon:text"
+    },
+    {
+      "condition": {
+        "advancement": "hexcasting:root",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "hexical:conjure_gummy",
+      "input": "guide.hexical.patterns.spells.conjurable_delights.1.input",
+      "op_id": "hexical:conjure_gummy",
+      "output": "",
+      "text": "guide.hexical.patterns.spells.conjurable_delights.1.text",
+      "type": "hexcasting:pattern"
+    },
+    {
+      "condition": {
+        "advancement": "hexcasting:root",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "hexical:conjure_hexburst",
+      "input": "guide.hexical.patterns.spells.conjurable_delights.2.input",
+      "op_id": "hexical:conjure_hexburst",
+      "output": "",
+      "text": "guide.hexical.patterns.spells.conjurable_delights.2.text",
+      "type": "hexcasting:pattern"
+    },
+    {
+      "condition": {
+        "advancement": "hexcasting:root",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "page_3",
+      "text": "guide.hexical.patterns.spells.conjurable_delights.3.text",
+      "title": "",
+      "type": "modonomicon:text"
+    },
+    {
+      "condition": {
+        "advancement": "hexcasting:root",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "hexical:conjure_hextito",
+      "input": "guide.hexical.patterns.spells.conjurable_delights.4.input",
+      "op_id": "hexical:conjure_hextito",
+      "output": "",
+      "text": "guide.hexical.patterns.spells.conjurable_delights.4.text",
+      "type": "hexcasting:pattern"
+    },
+    {
+      "condition": {
+        "advancement": "hexcasting:root",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "page_5",
+      "text": "guide.hexical.patterns.spells.conjurable_delights.5.text",
+      "title": "",
+      "type": "modonomicon:text"
+    }
+  ],
+  "sort_number": 21,
+  "type": "modonomicon:content",
+  "x": 0,
+  "y": 0
+}

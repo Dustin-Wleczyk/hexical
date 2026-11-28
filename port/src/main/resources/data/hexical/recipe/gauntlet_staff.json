@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "key": {
+    "I": "minecraft:copper_ingot",
+    "A": "hexcasting:charged_amethyst"
+  },
+  "pattern": [
+    " I ",
+    "IAI",
+    "II "
+  ],
+  "result": {
+    "id": "hexical:gauntlet_staff"
+  }
+}

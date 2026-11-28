@@ -1,0 +1,19 @@
+{
+  "black": "minecraft:black_candle",
+  "blue": "minecraft:blue_candle",
+  "brown": "minecraft:brown_candle",
+  "cyan": "minecraft:cyan_candle",
+  "gray": "minecraft:gray_candle",
+  "green": "minecraft:green_candle",
+  "light_blue": "minecraft:light_blue_candle",
+  "light_gray": "minecraft:light_gray_candle",
+  "lime": "minecraft:lime_candle",
+  "magenta": "minecraft:magenta_candle",
+  "orange": "minecraft:orange_candle",
+  "pink": "minecraft:pink_candle",
+  "purple": "minecraft:purple_candle",
+  "red": "minecraft:red_candle",
+  "uncolored": "minecraft:candle",
+  "white": "minecraft:white_candle",
+  "yellow": "minecraft:yellow_candle"
+}

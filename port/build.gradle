@@ -1,0 +1,17 @@
+plugins { id 'hex.acceptance' }
+version = '2.0.0+26.3.1'
+
+apply from: rootProject.file('gradle/production-provider-lock.gradle')
+
+sourceSets.main.java.srcDir('src/client/java')
+
+dependencies {
+    compileOnly files(new File(providers.gradleProperty('hexLocalMaven').get(), 'build-only/emi-port-forward-2.0.2+26.3+neoforge.jar'))
+    compileOnly files(new File(providers.gradleProperty('hexLocalMaven').get(), 'build-only/PlayerAnimationLibMerged-1.2.9+mc.26.3.jar'))
+}
+
+dependencies {
+    compileOnly('com.klikli_dev:modonomicon-26.3-neoforge:2.23.1') { transitive = false }
+}
+
+apply from: rootProject.file('gradle/guide-overlay.gradle')

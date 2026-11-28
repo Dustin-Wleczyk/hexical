@@ -1,0 +1,13 @@
+{
+  "required": true,
+  "package": "miyucomics.hexical.mixin",
+  "compatibilityLevel": "JAVA_25",
+  "mixins": [
+    "StaffGrimoire", "WristpocketMedia", "WristpocketTotem", "LegacyWristpocketPlayerData", "CatSitOnBlockGoalMixin", "SnifferEntityMixin", "SnifferBrainMixin", "LeiCastingEnvironmentMixin", "PedestalArmMixin", "SharedPatternMixin", "HexburstReadMixin", "RedstonePinSignals", "RedstonePinPistons", "EntityMuteMixin", "LesserSentinelPlayerData", "ShulkerVariant", "EraseAutographs", "AkashicShelfUse", "ReadCurioCompass", "WanderingTraderOffers", "DriverDotPatterns", "DriverDotValues",
+    "prestidigitation.ConcretePowderAccess", "prestidigitation.DispenserAccess", "prestidigitation.FurnaceAccess",
+    "prestidigitation.CreeperAccess", "prestidigitation.PufferfishAccess",
+    "prestidigitation.WolfAccess", "prestidigitation.SquidAccess", "prestidigitation.FoxAccess", "prestidigitation.LlamaAccess"
+  ],
+  "client": ["GuiSpellcastingMixin", "LeiHeartsMixin", "PedestalItemRender", "EntityMuteIndicator", "ShaderFrame"],
+  "injectors": { "defaultRequire": 1 }
+}

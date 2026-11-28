@@ -1,0 +1,16 @@
+{
+  "category": "hexcasting:patterns/spells",
+  "category_to_open": "hexcasting:specklikes",
+  "condition": {
+    "type": "modonomicon:none"
+  },
+  "icon": {
+    "id": "minecraft:beacon"
+  },
+  "id": "hexcasting:patterns/spells/category_specklikes",
+  "name": "hexical.category.specklikes",
+  "sort_number": 2,
+  "type": "modonomicon:category_link",
+  "x": 0,
+  "y": 0
+}

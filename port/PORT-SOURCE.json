@@ -1,0 +1,17 @@
+{
+  "upstream": "https://github.com/miyucomics/hexical.git",
+  "pinned_revision": "c516ea92db4029874a0a76f09856fbc3f6c16bef",
+  "original_notice_files": {
+    "LICENSE": "101e5aad43202d9829c0c50ab29bbbdc42340630dca6f507dfece145af437fa8"
+  },
+  "target": {
+    "minecraft": "26.3",
+    "neoforge": "26.3.0.98",
+    "java": 25
+  },
+  "reference_rc3_jar": "hexical-2.0.0+26.3.1.dev.sha256-e1487097d69e.jar",
+  "reference_rc3_sha256": "e1487097d69ef3e96d29047eb94e0d1d510685328852a0f6c624f740f4838df1",
+  "upstream_author_attribution": "Miyu (2026)",
+  "locked_input_manifest": "dependency-lock.json",
+  "additional_packaged_notices": []
+}

@@ -1,0 +1,94 @@
+{
+  "category": "hexcasting:patterns/spells",
+  "condition": {
+    "advancement": "hexcasting:root",
+    "flag": "",
+    "type": "hexcasting:guide_visibility"
+  },
+  "hide_while_locked": false,
+  "icon": {
+    "id": "minecraft:fire_charge"
+  },
+  "id": "hexcasting:patterns/spells/hexical_projectiles",
+  "name": "hexical.page.projectiles.title",
+  "pages": [
+    {
+      "condition": {
+        "advancement": "hexcasting:root",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "page_0",
+      "text": "guide.hexical.patterns.spells.projectiles.0.text",
+      "title": "",
+      "type": "modonomicon:text"
+    },
+    {
+      "condition": {
+        "advancement": "hexcasting:root",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "hexical:egg",
+      "input": "guide.hexical.patterns.spells.projectiles.1.input",
+      "op_id": "hexical:egg",
+      "output": "guide.hexical.patterns.spells.projectiles.1.output",
+      "text": "guide.hexical.patterns.spells.projectiles.1.text",
+      "type": "hexcasting:pattern"
+    },
+    {
+      "condition": {
+        "advancement": "hexcasting:root",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "hexical:llama_spit",
+      "input": "guide.hexical.patterns.spells.projectiles.2.input",
+      "op_id": "hexical:llama_spit",
+      "output": "guide.hexical.patterns.spells.projectiles.2.output",
+      "text": "guide.hexical.patterns.spells.projectiles.2.text",
+      "type": "hexcasting:pattern"
+    },
+    {
+      "condition": {
+        "advancement": "hexcasting:root",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "hexical:snowball",
+      "input": "guide.hexical.patterns.spells.projectiles.3.input",
+      "op_id": "hexical:snowball",
+      "output": "guide.hexical.patterns.spells.projectiles.3.output",
+      "text": "guide.hexical.patterns.spells.projectiles.3.text",
+      "type": "hexcasting:pattern"
+    },
+    {
+      "condition": {
+        "advancement": "hexcasting:root",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "hexical:ghast_fireball",
+      "input": "guide.hexical.patterns.spells.projectiles.4.input",
+      "op_id": "hexical:ghast_fireball",
+      "output": "guide.hexical.patterns.spells.projectiles.4.output",
+      "text": "guide.hexical.patterns.spells.projectiles.4.text",
+      "type": "hexcasting:pattern"
+    },
+    {
+      "condition": {
+        "advancement": "hexcasting:root",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "page_5",
+      "text": "guide.hexical.patterns.spells.projectiles.5.text",
+      "title": "",
+      "type": "modonomicon:text"
+    }
+  ],
+  "sort_number": 10,
+  "type": "modonomicon:content",
+  "x": 0,
+  "y": 0
+}

@@ -1,0 +1,109 @@
+{
+  "category": "hexcasting:patterns/spells",
+  "condition": {
+    "advancement": "hexcasting:root",
+    "flag": "",
+    "type": "hexcasting:guide_visibility"
+  },
+  "hide_while_locked": false,
+  "icon": {
+    "texture": "minecraft:textures/mob_effect/invisibility.png"
+  },
+  "id": "hexcasting:patterns/spells/hexical_shaders",
+  "name": "hexical.page.shaders.title",
+  "pages": [
+    {
+      "condition": {
+        "advancement": "hexcasting:root",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "page_0",
+      "text": "guide.hexical.patterns.spells.shaders.0.text",
+      "title": "",
+      "type": "modonomicon:text"
+    },
+    {
+      "condition": {
+        "advancement": "hexcasting:root",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "hexical:shader_clear",
+      "input": "",
+      "op_id": "hexical:shader_clear",
+      "output": "",
+      "text": "guide.hexical.patterns.spells.shaders.1.text",
+      "type": "hexcasting:pattern"
+    },
+    {
+      "condition": {
+        "advancement": "hexcasting:root",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "hexical:shader_owl",
+      "input": "",
+      "op_id": "hexical:shader_owl",
+      "output": "",
+      "text": "guide.hexical.patterns.spells.shaders.2.text",
+      "type": "hexcasting:pattern"
+    },
+    {
+      "condition": {
+        "advancement": "hexcasting:root",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "hexical:shader_lines",
+      "input": "",
+      "op_id": "hexical:shader_lines",
+      "output": "",
+      "text": "guide.hexical.patterns.spells.shaders.3.text",
+      "type": "hexcasting:pattern"
+    },
+    {
+      "condition": {
+        "advancement": "hexcasting:root",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "hexical:shader_tv",
+      "input": "",
+      "op_id": "hexical:shader_tv",
+      "output": "",
+      "text": "guide.hexical.patterns.spells.shaders.4.text",
+      "type": "hexcasting:pattern"
+    },
+    {
+      "condition": {
+        "advancement": "hexcasting:root",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "hexical:shader_media",
+      "input": "",
+      "op_id": "hexical:shader_media",
+      "output": "",
+      "text": "guide.hexical.patterns.spells.shaders.5.text",
+      "type": "hexcasting:pattern"
+    },
+    {
+      "condition": {
+        "advancement": "hexcasting:root",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "hexical:shader_spider",
+      "input": "",
+      "op_id": "hexical:shader_spider",
+      "output": "",
+      "text": "guide.hexical.patterns.spells.shaders.6.text",
+      "type": "hexcasting:pattern"
+    }
+  ],
+  "sort_number": 30,
+  "type": "modonomicon:content",
+  "x": 0,
+  "y": 0
+}

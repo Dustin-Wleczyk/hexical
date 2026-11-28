@@ -1,0 +1,57 @@
+{
+  "category": "hexcasting:patterns/spells",
+  "condition": {
+    "advancement": "hexcasting:root",
+    "flag": "",
+    "type": "hexcasting:guide_visibility"
+  },
+  "hide_while_locked": false,
+  "icon": {
+    "texture": "hexical:textures/misc/muted.png"
+  },
+  "id": "hexcasting:patterns/spells/hexical_mute",
+  "name": "hexical.page.mute.title",
+  "pages": [
+    {
+      "condition": {
+        "advancement": "hexcasting:root",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "hexical:mute",
+      "input": "guide.hexical.patterns.spells.mute.0.input",
+      "op_id": "hexical:mute",
+      "output": "",
+      "text": "guide.hexical.patterns.spells.mute.0.text",
+      "type": "hexcasting:pattern"
+    },
+    {
+      "condition": {
+        "advancement": "hexcasting:root",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "page_1",
+      "text": "guide.hexical.patterns.spells.mute.1.text",
+      "title": "",
+      "type": "modonomicon:text"
+    },
+    {
+      "condition": {
+        "advancement": "hexcasting:root",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "hexical:is_mute",
+      "input": "guide.hexical.patterns.spells.mute.2.input",
+      "op_id": "hexical:is_mute",
+      "output": "guide.hexical.patterns.spells.mute.2.output",
+      "text": "guide.hexical.patterns.spells.mute.2.text",
+      "type": "hexcasting:pattern"
+    }
+  ],
+  "sort_number": 11,
+  "type": "modonomicon:content",
+  "x": 0,
+  "y": 0
+}

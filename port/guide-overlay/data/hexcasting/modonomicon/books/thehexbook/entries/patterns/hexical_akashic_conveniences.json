@@ -1,0 +1,83 @@
+{
+  "category": "hexcasting:patterns",
+  "condition": {
+    "advancement": "hexcasting:enlightenment",
+    "flag": "",
+    "type": "hexcasting:guide_visibility"
+  },
+  "hide_while_locked": false,
+  "icon": {
+    "id": "hexcasting:akashic_bookshelf"
+  },
+  "id": "hexcasting:patterns/hexical_akashic_conveniences",
+  "name": "hexical.page.akashic_conveniences.title",
+  "pages": [
+    {
+      "condition": {
+        "advancement": "hexcasting:enlightenment",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "page_0",
+      "text": "guide.hexical.patterns.akashic_conveniences.0.text",
+      "title": "",
+      "type": "modonomicon:text"
+    },
+    {
+      "condition": {
+        "advancement": "hexcasting:enlightenment",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "hexical:key_shelf",
+      "input": "guide.hexical.patterns.akashic_conveniences.1.input",
+      "op_id": "hexical:key_shelf",
+      "output": "guide.hexical.patterns.akashic_conveniences.1.output",
+      "text": "guide.hexical.patterns.akashic_conveniences.1.text",
+      "type": "hexcasting:pattern"
+    },
+    {
+      "condition": {
+        "advancement": "hexcasting:enlightenment",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "hexical:read_shelf",
+      "input": "guide.hexical.patterns.akashic_conveniences.2.input",
+      "op_id": "hexical:read_shelf",
+      "output": "guide.hexical.patterns.akashic_conveniences.2.output",
+      "text": "guide.hexical.patterns.akashic_conveniences.2.text",
+      "type": "hexcasting:pattern"
+    },
+    {
+      "condition": {
+        "advancement": "hexcasting:enlightenment",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "hexical:write_shelf",
+      "input": "guide.hexical.patterns.akashic_conveniences.3.input",
+      "op_id": "hexical:write_shelf",
+      "output": "",
+      "text": "guide.hexical.patterns.akashic_conveniences.3.text",
+      "type": "hexcasting:pattern"
+    },
+    {
+      "condition": {
+        "advancement": "hexcasting:enlightenment",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "hexical:clear_shelf",
+      "input": "guide.hexical.patterns.akashic_conveniences.4.input",
+      "op_id": "hexical:clear_shelf",
+      "output": "",
+      "text": "guide.hexical.patterns.akashic_conveniences.4.text",
+      "type": "hexcasting:pattern"
+    }
+  ],
+  "sort_number": 13,
+  "type": "modonomicon:content",
+  "x": 0,
+  "y": 0
+}

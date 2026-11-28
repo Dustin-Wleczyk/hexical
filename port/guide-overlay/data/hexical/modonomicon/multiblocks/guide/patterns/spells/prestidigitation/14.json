@@ -1,0 +1,18 @@
+{
+  "mapping": {
+    "B": {
+      "block": "minecraft:note_block",
+      "type": "modonomicon:blockstate"
+    }
+  },
+  "pattern": {
+    "B": [
+      [
+        0,
+        0,
+        0
+      ]
+    ]
+  },
+  "type": "modonomicon:sparse"
+}

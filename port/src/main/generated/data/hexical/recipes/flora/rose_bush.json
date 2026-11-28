@@ -1,0 +1,10 @@
+{
+  "type": "hexical:conjure_flora",
+  "block": {
+    "name": "minecraft:rose_bush",
+    "properties": {
+      "half": "lower"
+    }
+  },
+  "cost": 5000
+}

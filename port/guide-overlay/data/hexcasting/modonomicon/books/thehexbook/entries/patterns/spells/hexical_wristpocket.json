@@ -1,0 +1,92 @@
+{
+  "category": "hexcasting:patterns/spells",
+  "condition": {
+    "advancement": "hexcasting:root",
+    "flag": "",
+    "type": "hexcasting:guide_visibility"
+  },
+  "hide_while_locked": false,
+  "icon": {
+    "id": "minecraft:bundle"
+  },
+  "id": "hexcasting:patterns/spells/hexical_wristpocket",
+  "name": "hexical.page.wristpocket.title",
+  "pages": [
+    {
+      "condition": {
+        "advancement": "hexcasting:root",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "page_0",
+      "text": "guide.hexical.patterns.spells.wristpocket.0.text",
+      "title": "",
+      "type": "modonomicon:text"
+    },
+    {
+      "condition": {
+        "advancement": "hexcasting:root",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "hexical:wristpocket",
+      "input": "",
+      "op_id": "hexical:wristpocket",
+      "output": "",
+      "text": "guide.hexical.patterns.spells.wristpocket.1.text",
+      "type": "hexcasting:pattern"
+    },
+    {
+      "condition": {
+        "advancement": "hexcasting:root",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "passive_items",
+      "text": "guide.hexical.patterns.spells.wristpocket.passive_items.text",
+      "title": "",
+      "type": "modonomicon:text"
+    },
+    {
+      "condition": {
+        "advancement": "hexcasting:root",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "hexical:wristpocket_item",
+      "input": "",
+      "op_id": "hexical:wristpocket_item",
+      "output": "guide.hexical.patterns.spells.wristpocket.2.output",
+      "text": "guide.hexical.patterns.spells.wristpocket.2.text",
+      "type": "hexcasting:pattern"
+    },
+    {
+      "condition": {
+        "advancement": "hexcasting:root",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "hexical:sleight",
+      "input": "guide.hexical.patterns.spells.wristpocket.3.input",
+      "op_id": "hexical:sleight",
+      "output": "",
+      "text": "guide.hexical.patterns.spells.wristpocket.3.text",
+      "type": "hexcasting:pattern"
+    },
+    {
+      "condition": {
+        "advancement": "hexcasting:root",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "page_4",
+      "text": "guide.hexical.patterns.spells.wristpocket.4.text",
+      "title": "",
+      "type": "modonomicon:text"
+    }
+  ],
+  "sort_number": 2,
+  "type": "modonomicon:content",
+  "x": 0,
+  "y": 0
+}

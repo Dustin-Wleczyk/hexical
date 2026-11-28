@@ -1,0 +1,10 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "key": {
+    "A": "hexcasting:charged_amethyst",
+    "N": "minecraft:enchanted_book",
+    "W": "hexcasting:edified_pressure_plate"
+  },
+  "pattern": ["AWA", "AN ", "AWA"],
+  "result": { "id": "hexical:grimoire" }
+}
