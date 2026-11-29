@@ -1,6 +1,6 @@
 # hexical for NeoForge 26.3
 
-**Unofficial port for Minecraft 26.3, NeoForge 26.3.0.98 and Java 25.** All credit for the original project goes to its original owners, authors and credited contributors. [Original project](https://github.com/miyucomics/hexical) · [Pinned source and original notices](https://github.com/miyucomics/hexical/tree/c516ea92db4029874a0a76f09856fbc3f6c16bef)
+**Unofficial port for Minecraft 26.3, NeoForge 26.3.0.98 through 26.3.0.102 and Java 25.** All credit for the original project goes to its original owners, authors and credited contributors. [Original project](https://github.com/miyucomics/hexical) · [Pinned source and original notices](https://github.com/miyucomics/hexical/tree/c516ea92db4029874a0a76f09856fbc3f6c16bef)
 
 Please do not open pull requests on this fork. Send proposed changes for the original project to its maintainers under their contribution rules. Report problems specific to the NeoForge 26.3 port in this fork’s issue tracker when enabled. See the original material below for its authors, artist, translation, and contributor credits and relative asset links. Recorded attribution: Miyu (2026)
 
@@ -15,7 +15,7 @@ cd port
 ./gradlew "-PhexLocalMaven=${HEXPORT_MAVEN:?Set HEXPORT_MAVEN to the extracted maven directory}" :jar
 ```
 
-In Windows PowerShell, run `cd port` followed by `.\gradlew.bat "-PhexLocalMaven=$env:HEXPORT_MAVEN" :jar`. The gameplay JAR appears in `port/build/libs/` relative to the repository root. Copy that JAR and its required mods into a fresh NeoForge 26.3.0.98 profile’s `mods/` directory.
+In Windows PowerShell, run `cd port` followed by `.\gradlew.bat "-PhexLocalMaven=$env:HEXPORT_MAVEN" :jar`. The gameplay JAR appears in `port/build/libs/` relative to the repository root. Copy that JAR and its required mods into a fresh NeoForge 26.3.0.98 through 26.3.0.102 profile’s `mods/` directory.
 
 ### Required runtime dependencies
 
@@ -30,14 +30,14 @@ Player Animation Library 1.2.9 (client poses), Hexal, Modonomicon, EMI recipe di
 
 ### Pinned local build and verification inputs
 
-- `at.petrak.hexcasting:hexcasting:1.0.0-dev.551b2deca384` (pinned-base)
+- `at.petrak.hexcasting:hexcasting:1.0.0+26.3.r34.e4eb6b46ee9b` (pinned-base)
 - `com.klikli_dev:modonomicon-26.3-neoforge:2.23.1` (hexical-runtime)
 - `file:PlayerAnimationLibMerged-1.2.9+mc.26.3.jar` (compile-only-provider). [Exact publisher release](https://modrinth.com/mod/player-animation-library/version/lQIjpkZc)
 - `file:emi-port-forward-2.0.2+26.3+neoforge.jar` (compile-only-provider). [Exact publisher release](https://modrinth.com/mod/pf-emi/version/88eQm3EQ)
 - `maven.modrinth:geckolib:5.5.7` (hexical-runtime)
-- `org.hexcasting.addons.fixture:hexal:0.3.1+26.3.1.sha256-4b28bcf1368030bc346324e34eea278f697d66ccd5cc9b406665cf9284085b41` (hexical-runtime)
-- `org.hexcasting.addons.fixture:hexpose:3.0.0+26.3.1.sha256-01c40863a9a8e28bf8745c2078bbfa37e242a588b531c67e8855bd0e3b714681` (hexical-runtime)
-- `org.hexcasting.addons.fixture:moreiotas:0.1.2+26.3.1.sha256-52003067f183ad87db2809d83c93c907884a0f52da301186330be7ccd622e7ef` (hexical-runtime)
+- `org.hexcasting.addons.fixture:hexal:0.3.1+26.3.1.r34.568681200796` (hexical-runtime)
+- `org.hexcasting.addons.fixture:hexpose:3.0.0+26.3.1.r34.d4057e0e9dd7` (hexical-runtime)
+- `org.hexcasting.addons.fixture:moreiotas:0.1.2+26.3.1.r34.b22010d34be5` (hexical-runtime)
 
 ## Notices
 
@@ -54,3 +54,7 @@ Over time, Hexical grew. I added Conjure Flower for a person I love. I added Gre
 Hexical is my passion project. It is my own additions and spins to a mod I greatly enjoyed for a game that I dearly adore. It also has a very flexible and fluid identity, but a distinct identity nonetheless. I have removed features like mage blocks that have been in since the beginning since they grew unwieldy to program and manage, and they could not be done justice in Hexical, nor did I feel that Hexical improved from their being there. Amber Seal was a spell that let you magically seal a block entity, break it, and move it elsewhere before placing but that felt so non-modular, like it was a thing to do rather than a function to do more things so I removed it before it ever had a public version.
 
 I wanted to make an addon that filled in the holes of the Hexcasting experience for me, while still being something I enjoy working on, and something with a coherent substance. Hexical is the mod that adds extra spells while also adding a handful of magical items and trinkets and quirky plushies to collect. Based on its popularity, it seems it has filled that gap for other people too. Enjoy :]
+
+## Build inputs from public sources
+
+To prepare the locked dependencies from public sources, use the [Hex Casting bootstrap](https://github.com/Dustin-Wleczyk/HexMod/blob/neoforge-26.3/port/README.md#build-from-source) with this port and its producer checkouts. Pass its Maven directory to the documented wrapper command.
