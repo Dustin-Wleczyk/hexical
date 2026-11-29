@@ -1,5 +1,9 @@
 package org.hexcasting.addons.acceptance;
 
+import net.neoforged.neoforge.server.ServerLifecycleHooks;
+import java.util.Objects;
+import at.petrak.hexcasting.common.casting.PatternRegistryManifest;
+import at.petrak.hexcasting.api.mod.HexTags;
 import at.petrak.hexcasting.api.HexAPI;
 import at.petrak.hexcasting.api.HexRegistries;
 import at.petrak.hexcasting.api.casting.ActionRegistryEntry;
@@ -97,7 +101,12 @@ public class HexicalAcceptance {
     @SuppressWarnings("unchecked")
     private static HexPattern pattern(Identifier action) {
         var registry = (Registry<ActionRegistryEntry>) BuiltInRegistries.REGISTRY.getValue(HexRegistries.ACTION.identifier());
-        return registry.getValue(action).prototype();
+        var entry = registry.get(action).orElseThrow();
+        if (!entry.is(HexTags.Actions.PER_WORLD_PATTERN)) {
+            return entry.value().prototype();
+        }
+        var world = ServerLifecycleHooks.getCurrentServer().overworld();
+        return Objects.requireNonNull(PatternRegistryManifest.getCanonicalStrokesPerWorld(entry.key(), world));
     }
 
     private static CastingVM cast(ServerPlayer caster, Identifier action, boolean success, Iota... args) {

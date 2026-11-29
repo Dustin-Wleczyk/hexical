@@ -12,7 +12,7 @@ description="Hex Casting addon for pattern and pigment manipulation, and magical
 [[dependencies.hexical]]
 modId="neoforge"
 type="required"
-versionRange="[26.3.0.98]"
+versionRange="[26.3.0.98,26.3.0.102]"
 ordering="NONE"
 side="BOTH"
 

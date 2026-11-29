@@ -1,22 +1,22 @@
 [
   {
-    "coordinate": "org.hexcasting.addons.fixture:moreiotas:0.1.2+26.3.1.sha256-52003067f183ad87db2809d83c93c907884a0f52da301186330be7ccd622e7ef",
-    "path": "org/hexcasting/addons/fixture/moreiotas/0.1.2+26.3.1.sha256-52003067f183ad87db2809d83c93c907884a0f52da301186330be7ccd622e7ef/moreiotas-0.1.2+26.3.1.sha256-52003067f183ad87db2809d83c93c907884a0f52da301186330be7ccd622e7ef.jar",
-    "sha256": "52003067f183ad87db2809d83c93c907884a0f52da301186330be7ccd622e7ef",
+    "coordinate": "org.hexcasting.addons.fixture:moreiotas:0.1.2+26.3.1.r34.b22010d34be5",
+    "path": "org/hexcasting/addons/fixture/moreiotas/0.1.2+26.3.1.r34.b22010d34be5/moreiotas-0.1.2+26.3.1.r34.b22010d34be5.jar",
+    "sha256": "b22010d34be5f102fb53a581b61bb2f2c98eaa11b4a68b5012c503daca08ea74",
     "scope": "hexical-runtime",
     "runtimeName": "moreiotas-0.1.2+26.3.1.jar"
   },
   {
-    "coordinate": "org.hexcasting.addons.fixture:hexpose:3.0.0+26.3.1.sha256-01c40863a9a8e28bf8745c2078bbfa37e242a588b531c67e8855bd0e3b714681",
-    "path": "org/hexcasting/addons/fixture/hexpose/3.0.0+26.3.1.sha256-01c40863a9a8e28bf8745c2078bbfa37e242a588b531c67e8855bd0e3b714681/hexpose-3.0.0+26.3.1.sha256-01c40863a9a8e28bf8745c2078bbfa37e242a588b531c67e8855bd0e3b714681.jar",
-    "sha256": "01c40863a9a8e28bf8745c2078bbfa37e242a588b531c67e8855bd0e3b714681",
+    "coordinate": "org.hexcasting.addons.fixture:hexpose:3.0.0+26.3.1.r34.d4057e0e9dd7",
+    "path": "org/hexcasting/addons/fixture/hexpose/3.0.0+26.3.1.r34.d4057e0e9dd7/hexpose-3.0.0+26.3.1.r34.d4057e0e9dd7.jar",
+    "sha256": "d4057e0e9dd7e0ed02b1fec6cb13f7327bf01d1472bc523583cc2bc476109a15",
     "scope": "hexical-runtime",
     "runtimeName": "hexpose-3.0.0+26.3.1.jar"
   },
   {
-    "coordinate": "org.hexcasting.addons.fixture:hexal:0.3.1+26.3.1.sha256-4b28bcf1368030bc346324e34eea278f697d66ccd5cc9b406665cf9284085b41",
-    "path": "org/hexcasting/addons/fixture/hexal/0.3.1+26.3.1.sha256-4b28bcf1368030bc346324e34eea278f697d66ccd5cc9b406665cf9284085b41/hexal-0.3.1+26.3.1.sha256-4b28bcf1368030bc346324e34eea278f697d66ccd5cc9b406665cf9284085b41.jar",
-    "sha256": "4b28bcf1368030bc346324e34eea278f697d66ccd5cc9b406665cf9284085b41",
+    "coordinate": "org.hexcasting.addons.fixture:hexal:0.3.1+26.3.1.r34.568681200796",
+    "path": "org/hexcasting/addons/fixture/hexal/0.3.1+26.3.1.r34.568681200796/hexal-0.3.1+26.3.1.r34.568681200796.jar",
+    "sha256": "568681200796bc2a7eb120f59e48745a5f966120b8f9268e5eb5c75f929b2704",
     "scope": "hexical-runtime",
     "runtimeName": "hexal-0.3.1+26.3.1.jar",
     "runtimeFlag": "hexicalHexalIntegration",
