@@ -1,42 +1,31 @@
 package miyucomics.hexical.feature.dyeing
 
+import at.petrak.hexcasting.api.casting.eval.CastingEnvironment
 import at.petrak.hexcasting.api.casting.iota.Iota
 import at.petrak.hexcasting.api.casting.iota.IotaType
 import at.petrak.hexcasting.api.casting.mishaps.MishapInvalidIota
-import at.petrak.hexcasting.api.casting.mishaps.MishapNotEnoughArgs
-import at.petrak.hexcasting.api.utils.asInt
-import net.minecraft.nbt.NbtElement
-import net.minecraft.nbt.NbtInt
-import net.minecraft.server.world.ServerWorld
-import net.minecraft.text.Text
-import net.minecraft.util.DyeColor
-import kotlin.enums.enumEntries
+import com.mojang.serialization.Codec
+import net.minecraft.network.RegistryFriendlyByteBuf
+import net.minecraft.network.codec.ByteBufCodecs
+import net.minecraft.network.codec.StreamCodec
+import net.minecraft.world.item.DyeColor
 
-class DyeIota(dye: DyeOption) : Iota(TYPE, dye) {
-	override fun isTruthy() = true
-	val dye: DyeOption = this.payload as DyeOption
-	override fun toleratesOther(that: Iota) = (typesMatch(this, that) && that is DyeIota) && this.dye == that.dye
-	override fun serialize(): NbtElement = NbtInt.of(dye.ordinal)
+class DyeIota(val dye: DyeOption) : Iota({ TYPE }) {
+    override fun display() = dye.text.copy()
+    override fun isTruthy(env: CastingEnvironment?) = true
+    override fun toleratesOther(that: Iota) = that is DyeIota && dye == that.dye
+    override fun hashCode() = dye.hashCode()
 
-	companion object {
-		val TYPE: IotaType<DyeIota> = object : IotaType<DyeIota>() {
-			override fun color() = -1
-			override fun deserialize(tag: NbtElement, world: ServerWorld) = DyeIota(enumEntries<DyeOption>()[tag.asInt])
-			override fun display(tag: NbtElement): Text = enumEntries<DyeOption>()[tag.asInt].text
-		}
-	}
+    companion object {
+        @JvmField
+        val TYPE = object : IotaType<DyeIota>() {
+            override fun codec() = Codec.intRange(0, DyeOption.entries.lastIndex).fieldOf("color")
+                .xmap({ DyeIota(DyeOption.entries[it]) }, { it.dye.ordinal })
+            override fun streamCodec(): StreamCodec<RegistryFriendlyByteBuf, DyeIota> =
+                ByteBufCodecs.VAR_INT.map({ DyeIota(DyeOption.entries[it]) }, { it.dye.ordinal }).cast()
+            override fun color() = -1
+        }
+    }
 }
 
-fun List<Iota>.getDye(idx: Int, argc: Int = 0): DyeOption {
-	val x = this.getOrElse(idx) { throw MishapNotEnoughArgs(idx + 1, this.size) }
-	if (x is DyeIota)
-		return x.dye
-	throw MishapInvalidIota.ofType(x, if (argc == 0) idx else argc - (idx + 1), "dye")
-}
-
-fun List<Iota>.getColoredDye(idx: Int, argc: Int = 0): DyeColor {
-	val dye = getDye(idx, argc)
-	if (dye != DyeOption.UNCOLORED)
-		return dye.dye!!
-	throw MishapInvalidIota.of(this[idx], if (argc == 0) idx else argc - (idx + 1), "colored_dye")
-}
+internal fun DyeIota.coloredDye(): DyeColor = dye.dye ?: throw MishapInvalidIota.of(this, 0, "colored_dye")

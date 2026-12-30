@@ -1,13 +1,15 @@
-#version 330 core
+#version 330
+#extension GL_ARB_separate_shader_objects : require
 
-in vec2 fragUV;
-in vec2 quadSize;
-in vec3 offset;
+#include <minecraft:globals.glsl>
 
-uniform float GameTime;
+layout(location = 0) in vec2 fragUV;
+layout(location = 1) in vec2 quadSize;
+layout(location = 2) in vec3 offset;
+
 uniform sampler2D Sampler0;
 
-out vec4 fragColor;
+layout(location = 0) out vec4 fragColor;
 
 const int SIZE = 64;
 const int TILE_W = 8;

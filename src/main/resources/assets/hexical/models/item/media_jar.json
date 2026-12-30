@@ -1,5 +1,5 @@
 {
-	"parent": "minecraft:builtin/entity",
+	"parent": "hexical:block/media_jar",
 	"display": {
 		"gui": {
 			"rotation": [ 30, 225, 0 ],

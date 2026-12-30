@@ -1,45 +1,40 @@
 package miyucomics.hexical.feature.pigment
 
+import at.petrak.hexcasting.api.casting.eval.CastingEnvironment
 import at.petrak.hexcasting.api.casting.iota.Iota
 import at.petrak.hexcasting.api.casting.iota.IotaType
 import at.petrak.hexcasting.api.casting.mishaps.MishapInvalidIota
-import at.petrak.hexcasting.api.casting.mishaps.MishapNotEnoughArgs
 import at.petrak.hexcasting.api.pigment.FrozenPigment
-import at.petrak.hexcasting.api.utils.putCompound
-import miyucomics.hexical.misc.TextUtilities.getPigmentedText
-import net.minecraft.nbt.NbtCompound
-import net.minecraft.nbt.NbtElement
-import net.minecraft.server.world.ServerWorld
-import net.minecraft.text.Text
+import net.minecraft.network.chat.Component
+import net.minecraft.world.item.ItemStack
+import net.minecraft.world.phys.Vec3
 
-class PigmentIota(pigment: FrozenPigment) : Iota(TYPE, pigment) {
-	override fun isTruthy() = true
-	val pigment: FrozenPigment = this.payload as FrozenPigment
-	override fun toleratesOther(that: Iota) = typesMatch(this, that) && this.pigment == (that as PigmentIota).pigment
+class PigmentIota(val pigment: FrozenPigment) : Iota({ TYPE }) {
+    override fun isTruthy(env: CastingEnvironment?) = true
+    override fun toleratesOther(that: Iota) =
+        that is PigmentIota && pigment.owner() == that.pigment.owner() && ItemStack.matches(pigment.item(), that.pigment.item())
 
-	override fun serialize(): NbtElement {
-		val compound = NbtCompound()
-		compound.putCompound("pigment", pigment.serializeToNBT())
-		compound.putString("name", pigment.item.translationKey)
-		return compound
-	}
+    override fun hashCode() = 31 * pigment.owner().hashCode() + ItemStack.hashItemAndComponents(pigment.item())
 
-	companion object {
-		val TYPE: IotaType<PigmentIota> = object : IotaType<PigmentIota>() {
-			override fun color() = 0xff_c466e3.toInt()
-			override fun deserialize(tag: NbtElement, world: ServerWorld) = PigmentIota(FrozenPigment.fromNBT((tag as NbtCompound).getCompound("pigment")))
-			override fun display(tag: NbtElement): Text {
-				val compound = tag as NbtCompound
-				val name = Text.translatable(compound.getString("name")).string
-				return getPigmentedText(name, FrozenPigment.fromNBT(compound.getCompound("pigment")))
-			}
-		}
-	}
+    override fun display(): Component {
+        val root = Component.empty()
+        val provider = pigment.colorProvider
+        pigment.item().hoverName.string.forEachIndexed { index, char ->
+            val color = provider.getColor(0f, Vec3(0.0, index * 0.5, 0.0)) and 0xffffff
+            root.append(Component.literal(char.toString()).withColor(color))
+        }
+        return root
+    }
+
+    companion object {
+        @JvmField
+        val TYPE = object : IotaType<PigmentIota>() {
+            override fun codec() = FrozenPigment.CODEC.fieldOf("pigment").xmap(::PigmentIota, PigmentIota::pigment)
+            override fun streamCodec() = FrozenPigment.STREAM_CODEC.map(::PigmentIota, PigmentIota::pigment)
+            override fun color() = 0xffc466e3.toInt()
+        }
+    }
 }
 
-fun List<Iota>.getPigment(idx: Int, argc: Int = 0): FrozenPigment {
-	val x = this.getOrElse(idx) { throw MishapNotEnoughArgs(idx + 1, this.size) }
-	if (x is PigmentIota)
-		return x.pigment
-	throw MishapInvalidIota.ofType(x, if (argc == 0) idx else argc - (idx + 1), "pigment")
-}
+internal fun List<Iota>.pigment(arity: Int): FrozenPigment =
+    (this[0] as? PigmentIota)?.pigment ?: throw MishapInvalidIota.ofType(this[0], arity - 1, "pigment")

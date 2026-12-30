@@ -10,41 +10,38 @@ import at.petrak.hexcasting.api.casting.mishaps.MishapBadCaster
 import at.petrak.hexcasting.api.casting.mishaps.MishapBadLocation
 import at.petrak.hexcasting.api.misc.MediaConstants
 import at.petrak.hexcasting.api.mod.HexConfig
-import net.minecraft.util.math.MathHelper
-import net.minecraft.util.math.Vec3d
+import net.minecraft.util.Mth
+import net.minecraft.world.phys.Vec3
 
 object OpGreaterBlink : SpellAction {
-	override val argc = 1
-	override fun execute(args: List<Iota>, env: CastingEnvironment): SpellAction.Result {
-		val caster = env.castingEntity ?: throw MishapBadCaster()
+    override val argc = 1
 
-		val providedOffset = args.getVec3(0, argc)
-		val straightAxis = caster.rotationVector
+    override fun execute(args: List<Iota>, env: CastingEnvironment): SpellAction.Result {
+        val caster = env.castingEntity ?: throw MishapBadCaster()
+        val offset = args.getVec3(0, argc)
+        val forward = caster.lookAngle
+        val pitch = (-caster.xRot + 90) * Mth.DEG_TO_RAD
+        val yaw = -caster.yHeadRot * Mth.DEG_TO_RAD
+        val pitchCosine = Mth.cos(pitch.toDouble()).toDouble()
+        val up = Vec3(Mth.sin(yaw.toDouble()) * pitchCosine, Mth.sin(pitch.toDouble()).toDouble(),
+            Mth.cos(yaw.toDouble()) * pitchCosine)
+        val side = forward.cross(up).normalize()
+        val worldOffset = side.scale(offset.x).add(up.scale(offset.y)).add(forward.scale(offset.z))
+        val destination = caster.position().add(worldOffset)
+        if (!HexConfig.server().canTeleportInThisDimension(env.world.dimension())) {
+            throw MishapBadLocation(destination, "bad_dimension")
+        }
+        if (!worldOffset.lengthSqr().isFinite() || worldOffset.length() > 128) {
+            throw MishapBadLocation(destination)
+        }
+        return SpellAction.Result(Spell(destination), MediaConstants.DUST_UNIT * 2,
+            listOf(ParticleSpray.cloud(destination, 1.0)))
+    }
 
-		val upPitch = (-caster.pitch + 90) * (Math.PI.toFloat() / 180)
-		val yaw = -caster.headYaw * (Math.PI.toFloat() / 180)
-		val h = MathHelper.cos(yaw).toDouble()
-		val j = MathHelper.cos(upPitch).toDouble()
-		val upAxis = Vec3d(MathHelper.sin(yaw).toDouble() * j, MathHelper.sin(upPitch).toDouble(), h * j)
-
-		val sideAxis = straightAxis.crossProduct(upAxis).normalize()
-		val worldOffset = Vec3d.ZERO
-			.add(sideAxis.multiply(providedOffset.x))
-			.add(upAxis.multiply(providedOffset.y))
-			.add(straightAxis.multiply(providedOffset.z))
-
-		val destination = caster.pos.add(worldOffset)
-		if (!HexConfig.server().canTeleportInThisDimension(env.world.registryKey))
-			throw MishapBadLocation(destination, "bad_dimension")
-
-		if (worldOffset.length() > 128)
-			throw MishapBadLocation(destination)
-		return SpellAction.Result(Spell(destination), MediaConstants.DUST_UNIT * 2, listOf(ParticleSpray.cloud(destination, 1.0)))
-	}
-
-	private data class Spell(val position: Vec3d) : RenderedSpell {
-		override fun cast(env: CastingEnvironment) {
-			env.castingEntity!!.requestTeleport(position.x, position.y, position.z)
-		}
-	}
+    private data class Spell(val destination: Vec3) : RenderedSpell {
+        override fun cast(env: CastingEnvironment) {
+            val caster = env.castingEntity ?: throw MishapBadCaster()
+            caster.teleportTo(destination.x, destination.y, destination.z)
+        }
+    }
 }

@@ -1,78 +1,52 @@
 package miyucomics.hexical.mixin;
 
-import com.llamalad7.mixinextras.injector.wrapoperation.Operation;
-import com.llamalad7.mixinextras.injector.wrapoperation.WrapOperation;
-import it.unimi.dsi.fastutil.objects.ObjectArrayList;
+import miyucomics.hexical.feature.periwinkle.Periwinkle;
 import miyucomics.hexical.feature.periwinkle.SnifferEntityMinterface;
-import net.minecraft.entity.ai.brain.Brain;
-import net.minecraft.entity.ai.brain.MemoryModuleType;
-import net.minecraft.entity.passive.SnifferEntity;
-import net.minecraft.item.ItemStack;
-import net.minecraft.loot.LootTable;
-import net.minecraft.loot.context.LootContextParameterSet;
-import net.minecraft.server.world.ServerWorld;
-import org.jetbrains.annotations.NotNull;
+import net.minecraft.resources.ResourceKey;
+import net.minecraft.server.level.ServerLevel;
+import net.minecraft.world.entity.ai.memory.MemoryModuleType;
+import net.minecraft.world.entity.animal.sniffer.Sniffer;
+import net.minecraft.world.entity.animal.sniffer.SnifferAi;
+import net.minecraft.world.level.storage.loot.LootTable;
 import org.spongepowered.asm.mixin.Mixin;
-import org.spongepowered.asm.mixin.Shadow;
 import org.spongepowered.asm.mixin.Unique;
 import org.spongepowered.asm.mixin.injection.At;
 import org.spongepowered.asm.mixin.injection.Inject;
+import org.spongepowered.asm.mixin.injection.ModifyArg;
 import org.spongepowered.asm.mixin.injection.callback.CallbackInfoReturnable;
 
-@Mixin(SnifferEntity.class)
-@SuppressWarnings("AddedMixinMembersNamePattern")
-public abstract class SnifferEntityMixin implements SnifferEntityMinterface {
-	@SuppressWarnings("UnusedReturnValue")
-	@Shadow public abstract SnifferEntity startState(SnifferEntity.State state);
-	@Shadow public abstract Brain<SnifferEntity> getBrain();
-	@Unique private ItemStack customItem = null;
-	@Unique private boolean isDiggingCustom = false;
+@Mixin(Sniffer.class)
+abstract class SnifferEntityMixin implements SnifferEntityMinterface {
+    @Unique private boolean hexical$diggingPeriwinkle;
 
-	@Override
-	public boolean isDiggingCustom() {
-		return isDiggingCustom;
-	}
+    @Override public boolean hexical$isDiggingPeriwinkle() { return hexical$diggingPeriwinkle; }
 
-	@Override
-	public void produceItem(@NotNull ItemStack stack) {
-		this.customItem = stack;
-		this.isDiggingCustom = true;
+    @Override
+    public void hexical$digPeriwinkle(ServerLevel level) {
+        Sniffer sniffer = (Sniffer) (Object) this;
+        var brain = sniffer.getBrain();
+        brain.stopAll(level, sniffer);
+        hexical$diggingPeriwinkle = true;
+        brain.setMemory(MemoryModuleType.SNIFFER_DIGGING, true);
+        brain.eraseMemory(MemoryModuleType.SNIFF_COOLDOWN);
+        brain.eraseMemory(MemoryModuleType.DIG_COOLDOWN);
+        brain.eraseMemory(MemoryModuleType.WALK_TARGET);
+        brain.eraseMemory(MemoryModuleType.SNIFFER_SNIFFING_TARGET);
+        brain.eraseMemory(MemoryModuleType.CANT_REACH_WALK_TARGET_SINCE);
+        SnifferAi.updateActivity(sniffer);
+        sniffer.transitionTo(Sniffer.State.DIGGING);
+    }
 
-		getBrain().remember(MemoryModuleType.SNIFFER_DIGGING, true);
-		getBrain().forget(MemoryModuleType.SNIFF_COOLDOWN);
-		getBrain().forget(MemoryModuleType.DIG_COOLDOWN);
-		getBrain().forget(MemoryModuleType.WALK_TARGET);
-		getBrain().forget(MemoryModuleType.SNIFFER_SNIFFING_TARGET);
-		getBrain().forget(MemoryModuleType.CANT_REACH_WALK_TARGET_SINCE);
+    @Inject(method = {"canDig()Z", "canSniff()Z"}, at = @At("HEAD"), cancellable = true)
+    private void hexical$allowMagicalDigging(CallbackInfoReturnable<Boolean> result) {
+        if (hexical$diggingPeriwinkle) result.setReturnValue(true);
+    }
 
-		SnifferEntity sniffer = (SnifferEntity) (Object) this;
-		getBrain().stopAllTasks((ServerWorld) sniffer.getWorld(), sniffer);
-		getBrain().resetPossibleActivities();
-		startState(SnifferEntity.State.DIGGING);
-	}
-
-	@Inject(method = "canTryToDig", at = @At("HEAD"), cancellable = true)
-	public void youWantToDig(CallbackInfoReturnable<Boolean> cir) {
-		if (isDiggingCustom)
-			cir.setReturnValue(true);
-	}
-
-	@Inject(method = "canDig", at = @At("HEAD"), cancellable = true)
-	public void youCanDig(CallbackInfoReturnable<Boolean> cir) {
-		if (isDiggingCustom)
-			cir.setReturnValue(true);
-	}
-
-	@WrapOperation(method = "dropSeeds", at = @At(value = "INVOKE", target = "Lnet/minecraft/loot/LootTable;generateLoot(Lnet/minecraft/loot/context/LootContextParameterSet;)Lit/unimi/dsi/fastutil/objects/ObjectArrayList;"))
-	public ObjectArrayList<ItemStack> alterDrops(LootTable instance, LootContextParameterSet parameters, Operation<ObjectArrayList<ItemStack>> original) {
-		if (isDiggingCustom) {
-			ObjectArrayList<ItemStack> newDrops = new ObjectArrayList<>();
-			newDrops.add(customItem);
-			customItem = null;
-			isDiggingCustom = false;
-			return newDrops;
-		}
-
-		return original.call(instance, parameters);
-	}
+    @ModifyArg(method = "dropSeed", index = 1, at = @At(value = "INVOKE",
+        target = "Lnet/minecraft/world/entity/animal/sniffer/Sniffer;dropFromGiftLootTable(Lnet/minecraft/server/level/ServerLevel;Lnet/minecraft/resources/ResourceKey;Ljava/util/function/BiConsumer;)Z"))
+    private ResourceKey<LootTable> hexical$chooseDigLoot(ResourceKey<LootTable> original) {
+        if (!hexical$diggingPeriwinkle) return original;
+        hexical$diggingPeriwinkle = false;
+        return Periwinkle.SNIFFER_LOOT;
+    }
 }

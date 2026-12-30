@@ -1,12 +1,6 @@
 {
-	"parent": "minecraft:item/generated",
-	"textures": {
-		"layer0": "hexical:item/arch_lamp_inactive"
-	},
-	"overrides": [
-		{
-			"predicate": {"active": 1},
-			"model": "hexical:item/arch_lamp_active"
-		}
-	]
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "hexical:item/arch_lamp_inactive"
+  }
 }

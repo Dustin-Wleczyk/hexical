@@ -1,8 +1,8 @@
 package miyucomics.hexical.feature.dyeing
 
-import net.minecraft.text.Style
-import net.minecraft.text.Text
-import net.minecraft.util.DyeColor
+import net.minecraft.network.chat.Style
+import net.minecraft.network.chat.Component
+import net.minecraft.world.item.DyeColor
 
 enum class DyeOption(val color: Int, val dye: DyeColor?) {
 	UNCOLORED(0xFF00FF, null),
@@ -26,7 +26,7 @@ enum class DyeOption(val color: Int, val dye: DyeColor?) {
 	val key = name.lowercase() // "light_blue", "uncolored". Used as the JSON key and the lang key suffix
 	val slug = if (dye == null) "" else key // "light_blue" or "" for uncolored. For patterns like `dye_colorizer_{color}`
 	val prefix = if (dye == null) "" else "${key}_"  // "light_blue_" or "" for uncolored. For patterns like `{color_}wool`
-	val text: Text = Text.translatable("dye.hexical.$key").setStyle(Style.EMPTY.withColor(color))
+	val text: Component = Component.translatable("dye.hexical.$key").setStyle(Style.EMPTY.withColor(color))
 
 	companion object {
 		private val byDye = entries.associateBy { it.dye }

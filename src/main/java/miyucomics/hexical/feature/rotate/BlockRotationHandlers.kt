@@ -1,43 +1,34 @@
 package miyucomics.hexical.feature.rotate
 
-import miyucomics.hexical.misc.InitHook
-import net.minecraft.block.BlockState
-import net.minecraft.state.property.Properties
-import net.minecraft.util.math.Direction
+import net.minecraft.core.Direction
+import net.minecraft.world.level.block.state.BlockState
+import net.minecraft.world.level.block.state.properties.BlockStateProperties
 
-object BlockRotationHandlers : InitHook() {
-    private val handlers = mutableListOf<BlockRotationHandler>()
+interface BlockRotationHandler {
+    fun canHandle(state: BlockState, direction: Direction): Boolean
+    fun handle(state: BlockState, direction: Direction): BlockState
+}
 
-    override fun init() {
-        register(object : BlockRotationHandler {
-            override fun canHandle(state: BlockState, direction: Direction) = state.properties.contains(Properties.AXIS)
-            override fun handle(state: BlockState, direction: Direction) = state.with(Properties.AXIS, direction.axis)
-        })
-
-        register(object : BlockRotationHandler {
-            override fun canHandle(state: BlockState, direction: Direction) = state.properties.contains(Properties.FACING)
-            override fun handle(state: BlockState, direction: Direction) = state.with(Properties.FACING, direction)
-        })
-
-        register(object : BlockRotationHandler {
-            override fun canHandle(state: BlockState, direction: Direction) = state.properties.contains(Properties.HOPPER_FACING) && direction != Direction.UP
-            override fun handle(state: BlockState, direction: Direction) = state.with(Properties.HOPPER_FACING, direction)
-        })
-
-        register(object : BlockRotationHandler {
-            override fun canHandle(state: BlockState, direction: Direction) = state.properties.contains(Properties.HORIZONTAL_FACING) && direction != Direction.UP  && direction != Direction.DOWN
-            override fun handle(state: BlockState, direction: Direction) = state.with(Properties.HORIZONTAL_FACING, direction)
-        })
-
-        register(object : BlockRotationHandler {
-            override fun canHandle(state: BlockState, direction: Direction) = state.properties.contains(Properties.VERTICAL_DIRECTION) && !(direction == Direction.UP || direction == Direction.DOWN)
-            override fun handle(state: BlockState, direction: Direction) = state.with(Properties.VERTICAL_DIRECTION, direction)
-        })
-    }
+object BlockRotationHandlers {
+    private val extensions = mutableListOf<BlockRotationHandler>()
 
     fun register(handler: BlockRotationHandler) {
-        handlers += handler
+        extensions.add(handler)
     }
 
-    fun modify(state: BlockState, direction: Direction) = handlers.firstOrNull { it.canHandle(state, direction) }?.handle(state, direction)
+    fun modify(state: BlockState, direction: Direction): BlockState? {
+        return when {
+            state.hasProperty(BlockStateProperties.AXIS) ->
+                state.setValue(BlockStateProperties.AXIS, direction.axis)
+            state.hasProperty(BlockStateProperties.FACING) ->
+                state.setValue(BlockStateProperties.FACING, direction)
+            state.hasProperty(BlockStateProperties.FACING_HOPPER) && direction != Direction.UP ->
+                state.setValue(BlockStateProperties.FACING_HOPPER, direction)
+            state.hasProperty(BlockStateProperties.HORIZONTAL_FACING) && direction.axis.isHorizontal ->
+                state.setValue(BlockStateProperties.HORIZONTAL_FACING, direction)
+            state.hasProperty(BlockStateProperties.VERTICAL_DIRECTION) && direction.axis.isVertical ->
+                state.setValue(BlockStateProperties.VERTICAL_DIRECTION, direction)
+            else -> extensions.firstOrNull { it.canHandle(state, direction) }?.handle(state, direction)
+        }
+    }
 }

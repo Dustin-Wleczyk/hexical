@@ -9,49 +9,67 @@ import at.petrak.hexcasting.api.casting.iota.Iota
 import at.petrak.hexcasting.api.casting.mishaps.MishapBadBlock
 import at.petrak.hexcasting.api.casting.mishaps.MishapInvalidIota
 import miyucomics.hexpose.iotas.getBlockType
-import net.minecraft.block.Block
-import net.minecraft.block.BlockState
-import net.minecraft.block.FlowerPotBlock
-import net.minecraft.block.TallPlantBlock
-import net.minecraft.registry.tag.BlockTags
-import net.minecraft.util.math.BlockPos
-import net.minecraft.util.math.Direction
-import net.minecraft.util.math.Vec3d
+import net.minecraft.core.BlockPos
+import net.minecraft.core.Direction
+import net.minecraft.server.level.ServerLevel
+import net.minecraft.tags.BlockTags
+import net.minecraft.world.level.block.Block
+import net.minecraft.world.level.block.DoublePlantBlock
+import net.minecraft.world.level.block.FlowerPotBlock
+import net.minecraft.world.level.block.state.BlockState
+import net.minecraft.world.level.block.state.properties.BlockStateProperties
+import net.minecraft.world.phys.Vec3
 
 object OpConjureFlora : SpellAction {
-	override val argc = 2
-	override fun execute(args: List<Iota>, env: CastingEnvironment): SpellAction.Result {
-		val position = args.getBlockPos(0, argc)
-		env.assertPosInRange(position)
+    override val argc = 2
 
-		val recipe = ConjureFloraHook.getRecipe(env.world, args.getBlockType(1, argc)) ?: throw MishapInvalidIota.of(args[1], 0, "conjurable_flora_id")
+    override fun execute(args: List<Iota>, env: CastingEnvironment): SpellAction.Result {
+        val pos = args.getBlockPos(0, argc)
+        env.assertPosInRangeForEditing(pos)
 
-		if (env.world.getBlockState(position).isIn(BlockTags.FLOWER_POTS) && FlowerPotBlock.CONTENT_TO_POTTED.contains(recipe.state.block))
-			return SpellAction.Result(PotPlant(position, recipe.state), recipe.cost, listOf(ParticleSpray.cloud(Vec3d.ofCenter(position), 1.0)))
+        val species = args.getBlockType(1, argc)
+        val recipe = env.world.recipeAccess().recipeMap().byType(ConjureFloraRecipe.TYPE.get())
+            .firstOrNull { it.value().block().block == species }?.value()
+            ?: throw MishapInvalidIota.of(args[1], 0, "conjurable_flora_id")
+        val plant = recipe.block()
+        val target = env.world.getBlockState(pos)
+        val potted = if (target.`is`(BlockTags.FLOWER_POTS)) {
+            (target.block as? FlowerPotBlock)?.emptyPot?.getFullPot(species)?.defaultBlockState()?.takeUnless { it.isAir }
+        } else null
+        val amount = BlockStateProperties.FLOWER_AMOUNT
+        val effect = when {
+            potted != null -> Plant(pos, target, potted)
+            target.`is`(species) && target.hasProperty(amount) && target.getValue(amount) < 4 ->
+                Plant(pos, target, target.setValue(amount, target.getValue(amount) + 1))
+            else -> {
+                if (!target.canBeReplaced()) throw MishapBadBlock.of(pos, "flower_spawnable")
+                val upper = if (plant.block is DoublePlantBlock) pos.above() else null
+                if (upper != null) {
+                    env.assertPosInRangeForEditing(upper)
+                    if (!env.world.getBlockState(upper).canBeReplaced()) throw MishapBadBlock.of(upper, "flower_spawnable")
+                }
+                if (!hasSupport(env.world, pos)) throw MishapBadBlock.of(pos.below(), "solid_platform")
+                Plant(pos, target, plant, onGround = true)
+            }
+        }
+        return SpellAction.Result(effect, recipe.cost(), listOf(ParticleSpray.cloud(Vec3.atCenterOf(pos), 1.0)))
+    }
 
-		if (!env.world.getBlockState(position).isReplaceable)
-			throw MishapBadBlock.of(position, "flower_spawnable")
-		if (recipe.state.properties.contains(TallPlantBlock.HALF) && !env.world.getBlockState(position.up()).isReplaceable)
-			throw MishapBadBlock.of(position.up(), "flower_spawnable")
-		if (!env.world.getBlockState(position.down()).isSideSolidFullSquare(env.world, position.down(), Direction.UP))
-			throw MishapBadBlock.of(position.down(), "solid_platform")
+    private fun hasSupport(world: ServerLevel, pos: BlockPos): Boolean =
+        world.getBlockState(pos.below()).isFaceSturdy(world, pos.below(), Direction.UP)
 
-		return SpellAction.Result(GroundPlant(position, recipe.state), recipe.cost, listOf(ParticleSpray.cloud(Vec3d.ofCenter(position), 1.0)))
-	}
-
-	private data class GroundPlant(val position: BlockPos, val flower: BlockState) : RenderedSpell {
-		override fun cast(env: CastingEnvironment) {
-			if (flower.block is TallPlantBlock) {
-				TallPlantBlock.placeAt(env.world, flower, position, Block.NOTIFY_LISTENERS or Block.FORCE_STATE)
-			} else {
-				env.world.setBlockState(position, flower)
-			}
-		}
-	}
-
-	private data class PotPlant(val position: BlockPos, val flower: BlockState) : RenderedSpell {
-		override fun cast(env: CastingEnvironment) {
-			env.world.setBlockState(position, FlowerPotBlock.CONTENT_TO_POTTED[flower.block]!!.defaultState)
-		}
-	}
+    private data class Plant(val pos: BlockPos, val original: BlockState, val plant: BlockState,
+                             val onGround: Boolean = false) : RenderedSpell {
+        override fun cast(env: CastingEnvironment) {
+            val world = env.world
+            if (!env.canEditBlockAt(pos) || world.getBlockState(pos) != original || (onGround && !hasSupport(world, pos))) return
+            if (onGround && plant.block is DoublePlantBlock) {
+                val upper = pos.above()
+                if (!env.canEditBlockAt(upper) || !world.getBlockState(upper).canBeReplaced()) return
+                DoublePlantBlock.placeAt(world, plant, pos, Block.UPDATE_CLIENTS or Block.UPDATE_KNOWN_SHAPE)
+            } else {
+                world.setBlockAndUpdate(pos, plant)
+            }
+        }
+    }
 }
